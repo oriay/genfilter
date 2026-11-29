@@ -6467,6 +6467,7 @@ host, roblox-poc.global.ssl.fastly.net, geolocation-!cn
 host, robloxcorp.s.llnwi.net, geolocation-!cn
 host-suffix, snk-corp.co.jp, geolocation-!cn
 host-suffix, snk-corp.info, geolocation-!cn
+host-suffix, snkesports.com, geolocation-!cn
 host-suffix, snkplaymore.info, geolocation-!cn
 host-suffix, playartifact.com, geolocation-!cn
 host-suffix, s.team, geolocation-!cn

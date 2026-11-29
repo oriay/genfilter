@@ -988,6 +988,7 @@ host, roblox-poc.global.ssl.fastly.net, category-games
 host, robloxcorp.s.llnwi.net, category-games
 host-suffix, snk-corp.co.jp, category-games
 host-suffix, snk-corp.info, category-games
+host-suffix, snkesports.com, category-games
 host-suffix, snkplaymore.info, category-games
 host-suffix, playartifact.com, category-games
 host-suffix, s.team, category-games
