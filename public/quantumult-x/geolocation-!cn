@@ -3333,17 +3333,17 @@ host-suffix, discordapp.io, geolocation-!cn
 host-suffix, discordcdn.com, geolocation-!cn
 host, discord-attachments-uploads-prd.storage.googleapis.com, geolocation-!cn
 host, hammerandchisel.ssl.zendesk.com, geolocation-!cn
-host-suffix, fluxer.app, geolocation-!cn
-host-suffix, fluxer.com, geolocation-!cn
-host-suffix, fluxer.dev, geolocation-!cn
-host-suffix, fluxer.gg, geolocation-!cn
-host-suffix, fluxer.gift, geolocation-!cn
-host-suffix, fluxer.media, geolocation-!cn
-host-suffix, fluxer.tools, geolocation-!cn
-host-suffix, fluxerapp.com, geolocation-!cn
-host-suffix, fluxerstatus.com, geolocation-!cn
-host-suffix, fluxerstatic.com, geolocation-!cn
-host-suffix, fluxerusercontent.com, geolocation-!cn
+host-suffix, fluxer.app, geolocation-!cn
+host-suffix, fluxer.com, geolocation-!cn
+host-suffix, fluxer.dev, geolocation-!cn
+host-suffix, fluxer.gg, geolocation-!cn
+host-suffix, fluxer.gift, geolocation-!cn
+host-suffix, fluxer.media, geolocation-!cn
+host-suffix, fluxer.tools, geolocation-!cn
+host-suffix, fluxerapp.com, geolocation-!cn
+host-suffix, fluxerstatus.com, geolocation-!cn
+host-suffix, fluxerstatic.com, geolocation-!cn
+host-suffix, fluxerusercontent.com, geolocation-!cn
 host-suffix, freenode.net, geolocation-!cn
 host-suffix, intercom.com, geolocation-!cn
 host-suffix, intercom.io, geolocation-!cn
@@ -18685,6 +18685,7 @@ host-suffix, alibabacloud.com.hk, geolocation-!cn
 host-suffix, alibabacloud.com.my, geolocation-!cn
 host-suffix, alibabacloud.com.sg, geolocation-!cn
 host-suffix, alibabacloud.com.tw, geolocation-!cn
+host-suffix, alibabacloudsso.com, geolocation-!cn
 host-suffix, alicloud.com, geolocation-!cn
 host, account-cn.alibabacloud.com, geolocation-!cn
 host, api.alibabacloud.com, geolocation-!cn

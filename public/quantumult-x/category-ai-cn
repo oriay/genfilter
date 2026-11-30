@@ -33,8 +33,12 @@ host-suffix, xinghuo.xfyun.cn, category-ai-cn
 host-suffix, hailuoai.com, category-ai-cn
 host-suffix, minimaxi.com, category-ai-cn
 host-suffix, xingyeai.com, category-ai-cn
+host-suffix, chatterfly.cn, category-ai-cn
+host-suffix, chatterfly.tencent.com, category-ai-cn
+host-suffix, chatterflycdn.com, category-ai-cn
 host-suffix, codebuddy.cn, category-ai-cn
 host-suffix, workbuddy.cn, category-ai-cn
+host-suffix, workbuddy.host, category-ai-cn
 host-suffix, hunyuan.tencent.com, category-ai-cn
 host-suffix, yuanbao.tencent.com, category-ai-cn
 host-suffix, yuanqi.tencent.com, category-ai-cn

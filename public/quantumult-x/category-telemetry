@@ -575,6 +575,7 @@ host-suffix, alibabacloud.com.hk, category-telemetry
 host-suffix, alibabacloud.com.my, category-telemetry
 host-suffix, alibabacloud.com.sg, category-telemetry
 host-suffix, alibabacloud.com.tw, category-telemetry
+host-suffix, alibabacloudsso.com, category-telemetry
 host-suffix, alicloud.com, category-telemetry
 host, account-cn.alibabacloud.com, category-telemetry
 host, api.alibabacloud.com, category-telemetry

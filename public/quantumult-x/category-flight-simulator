@@ -3,6 +3,8 @@ host-suffix, beyondatc.net, category-flight-simulator
 host-suffix, fsdreamteam.com, category-flight-simulator
 host-suffix, virtualisoftware.com, category-flight-simulator
 host, fsdt.virtuali.s3.amazonaws.com, category-flight-simulator
+host-suffix, flightfactor.aero, category-flight-simulator
+host-suffix, x-updater.com, category-flight-simulator
 host-suffix, hifisimtech.com, category-flight-simulator
 host-suffix, hifisimtech.zendesk.com, category-flight-simulator
 host-suffix, infiniteflight.com, category-flight-simulator

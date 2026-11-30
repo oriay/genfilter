@@ -286,6 +286,7 @@ host-suffix, alibabacloud.com.hk, category-companies
 host-suffix, alibabacloud.com.my, category-companies
 host-suffix, alibabacloud.com.sg, category-companies
 host-suffix, alibabacloud.com.tw, category-companies
+host-suffix, alibabacloudsso.com, category-companies
 host-suffix, alicloud.com, category-companies
 host, account-cn.alibabacloud.com, category-companies
 host, api.alibabacloud.com, category-companies

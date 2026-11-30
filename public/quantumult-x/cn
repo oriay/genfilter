@@ -658,8 +658,6 @@ host-suffix, 114chn.com, cn
 host-suffix, 114piaowu.com, cn
 host-suffix, 114shouji.com, cn
 host-suffix, 119you.com, cn
-host-suffix, 123juzi.com, cn
-host-suffix, 123juzi.net, cn
 host-suffix, 123u.com, cn
 host-suffix, 1637.com, cn
 host-suffix, 16888.com, cn
@@ -1933,6 +1931,7 @@ host-suffix, jinglingbiaozhu.com, cn
 host-suffix, oschina.net, cn
 host-suffix, gitee.com, cn
 host-suffix, gitee.io, cn
+host-suffix, giteeusercontent.com, cn
 host-suffix, pgyer.com, cn
 host-suffix, tracup.com, cn
 host-suffix, frontjs.com, cn
@@ -5634,8 +5633,12 @@ host-suffix, xinghuo.xfyun.cn, cn
 host-suffix, hailuoai.com, cn
 host-suffix, minimaxi.com, cn
 host-suffix, xingyeai.com, cn
+host-suffix, chatterfly.cn, cn
+host-suffix, chatterfly.tencent.com, cn
+host-suffix, chatterflycdn.com, cn
 host-suffix, codebuddy.cn, cn
 host-suffix, workbuddy.cn, cn
+host-suffix, workbuddy.host, cn
 host-suffix, hunyuan.tencent.com, cn
 host-suffix, yuanbao.tencent.com, cn
 host-suffix, yuanqi.tencent.com, cn
@@ -6374,6 +6377,7 @@ host-suffix, alibabacloud.com.hk, cn
 host-suffix, alibabacloud.com.my, cn
 host-suffix, alibabacloud.com.sg, cn
 host-suffix, alibabacloud.com.tw, cn
+host-suffix, alibabacloudsso.com, cn
 host-suffix, alicloud.com, cn
 host, account-cn.alibabacloud.com, cn
 host, api.alibabacloud.com, cn

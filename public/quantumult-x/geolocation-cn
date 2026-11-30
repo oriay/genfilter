@@ -609,8 +609,6 @@ host-suffix, 114chn.com, geolocation-cn
 host-suffix, 114piaowu.com, geolocation-cn
 host-suffix, 114shouji.com, geolocation-cn
 host-suffix, 119you.com, geolocation-cn
-host-suffix, 123juzi.com, geolocation-cn
-host-suffix, 123juzi.net, geolocation-cn
 host-suffix, 123u.com, geolocation-cn
 host-suffix, 1637.com, geolocation-cn
 host-suffix, 16888.com, geolocation-cn
@@ -1884,6 +1882,7 @@ host-suffix, jinglingbiaozhu.com, geolocation-cn
 host-suffix, oschina.net, geolocation-cn
 host-suffix, gitee.com, geolocation-cn
 host-suffix, gitee.io, geolocation-cn
+host-suffix, giteeusercontent.com, geolocation-cn
 host-suffix, pgyer.com, geolocation-cn
 host-suffix, tracup.com, geolocation-cn
 host-suffix, frontjs.com, geolocation-cn
@@ -5585,8 +5584,12 @@ host-suffix, xinghuo.xfyun.cn, geolocation-cn
 host-suffix, hailuoai.com, geolocation-cn
 host-suffix, minimaxi.com, geolocation-cn
 host-suffix, xingyeai.com, geolocation-cn
+host-suffix, chatterfly.cn, geolocation-cn
+host-suffix, chatterfly.tencent.com, geolocation-cn
+host-suffix, chatterflycdn.com, geolocation-cn
 host-suffix, codebuddy.cn, geolocation-cn
 host-suffix, workbuddy.cn, geolocation-cn
+host-suffix, workbuddy.host, geolocation-cn
 host-suffix, hunyuan.tencent.com, geolocation-cn
 host-suffix, yuanbao.tencent.com, geolocation-cn
 host-suffix, yuanqi.tencent.com, geolocation-cn
@@ -6325,6 +6328,7 @@ host-suffix, alibabacloud.com.hk, geolocation-cn
 host-suffix, alibabacloud.com.my, geolocation-cn
 host-suffix, alibabacloud.com.sg, geolocation-cn
 host-suffix, alibabacloud.com.tw, geolocation-cn
+host-suffix, alibabacloudsso.com, geolocation-cn
 host-suffix, alicloud.com, geolocation-cn
 host, account-cn.alibabacloud.com, geolocation-cn
 host, api.alibabacloud.com, geolocation-cn

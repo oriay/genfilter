@@ -626,6 +626,7 @@ host-suffix, alibabacloud.com.hk, category-ads-all
 host-suffix, alibabacloud.com.my, category-ads-all
 host-suffix, alibabacloud.com.sg, category-ads-all
 host-suffix, alibabacloud.com.tw, category-ads-all
+host-suffix, alibabacloudsso.com, category-ads-all
 host-suffix, alicloud.com, category-ads-all
 host, account-cn.alibabacloud.com, category-ads-all
 host, api.alibabacloud.com, category-ads-all

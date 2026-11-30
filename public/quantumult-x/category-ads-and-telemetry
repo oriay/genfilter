@@ -605,6 +605,7 @@ host-suffix, alibabacloud.com.hk, category-ads-and-telemetry
 host-suffix, alibabacloud.com.my, category-ads-and-telemetry
 host-suffix, alibabacloud.com.sg, category-ads-and-telemetry
 host-suffix, alibabacloud.com.tw, category-ads-and-telemetry
+host-suffix, alibabacloudsso.com, category-ads-and-telemetry
 host-suffix, alicloud.com, category-ads-and-telemetry
 host, account-cn.alibabacloud.com, category-ads-and-telemetry
 host, api.alibabacloud.com, category-ads-and-telemetry
@@ -10563,6 +10564,7 @@ host-suffix, alibabacloud.com.hk, category-ads-and-telemetry
 host-suffix, alibabacloud.com.my, category-ads-and-telemetry
 host-suffix, alibabacloud.com.sg, category-ads-and-telemetry
 host-suffix, alibabacloud.com.tw, category-ads-and-telemetry
+host-suffix, alibabacloudsso.com, category-ads-and-telemetry
 host-suffix, alicloud.com, category-ads-and-telemetry
 host, account-cn.alibabacloud.com, category-ads-and-telemetry
 host, api.alibabacloud.com, category-ads-and-telemetry

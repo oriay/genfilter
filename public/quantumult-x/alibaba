@@ -226,6 +226,7 @@ host-suffix, alibabacloud.com.hk, alibaba
 host-suffix, alibabacloud.com.my, alibaba
 host-suffix, alibabacloud.com.sg, alibaba
 host-suffix, alibabacloud.com.tw, alibaba
+host-suffix, alibabacloudsso.com, alibaba
 host-suffix, alicloud.com, alibaba
 host, account-cn.alibabacloud.com, alibaba
 host, api.alibabacloud.com, alibaba
