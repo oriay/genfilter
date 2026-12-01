@@ -2393,10 +2393,14 @@ host-suffix, xn--hxtr4rozx.xn--czr694b, category-companies
 host-suffix, xn--kput3imi374g.xn--hxt814e, category-companies
 host-suffix, xn--ohq11k7pl25iyo8a.cn, category-companies
 host-suffix, xn--ruq8a011kt6y.xn--hxt814e, category-companies
-host, apple.com.akadns.net, category-companies
-host, configuration-lb.ls-apple.com.akadns.net, category-companies
-host, push-apple.com.akadns.net, category-companies
+host-suffix, apple-support.akadns.net, category-companies
+host-suffix, apple.com.akadns.net, category-companies
+host-suffix, apple.com.edgekey.net, category-companies
+host-suffix, cdn-apple.com.akadns.net, category-companies
 host-suffix, courier-push-apple.com.akadns.net, category-companies
+host-suffix, ls-apple.com.akadns.net, category-companies
+host-suffix, origin-apple.com.akadns.net, category-companies
+host-suffix, push-apple.com.akadns.net, category-companies
 host-suffix, captive.apple.com, category-companies
 host, amp-api-edge.apps.apple.com, category-companies
 host, amp-api-search-edge.apps.apple.com, category-companies
@@ -3313,7 +3317,8 @@ host-suffix, me.com, category-companies
 host-suffix, myicloud.net, category-companies
 host-suffix, mylcloud.net, category-companies
 host-suffix, wwwicloud.com, category-companies
-host, www-cdn.icloud.com.akadns.net, category-companies
+host-suffix, icloud.com.akadns.net, category-companies
+host-suffix, icloud.com.edgekey.net, category-companies
 host-suffix, mask-api.icloud.com, category-companies
 host-suffix, mask-h2.icloud.com, category-companies
 host-suffix, mask.icloud.com, category-companies

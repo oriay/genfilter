@@ -1796,10 +1796,14 @@ host-suffix, xn--hxtr4rozx.xn--czr694b, category-ads
 host-suffix, xn--kput3imi374g.xn--hxt814e, category-ads
 host-suffix, xn--ohq11k7pl25iyo8a.cn, category-ads
 host-suffix, xn--ruq8a011kt6y.xn--hxt814e, category-ads
-host, apple.com.akadns.net, category-ads
-host, configuration-lb.ls-apple.com.akadns.net, category-ads
-host, push-apple.com.akadns.net, category-ads
+host-suffix, apple-support.akadns.net, category-ads
+host-suffix, apple.com.akadns.net, category-ads
+host-suffix, apple.com.edgekey.net, category-ads
+host-suffix, cdn-apple.com.akadns.net, category-ads
 host-suffix, courier-push-apple.com.akadns.net, category-ads
+host-suffix, ls-apple.com.akadns.net, category-ads
+host-suffix, origin-apple.com.akadns.net, category-ads
+host-suffix, push-apple.com.akadns.net, category-ads
 host-suffix, captive.apple.com, category-ads
 host, amp-api-edge.apps.apple.com, category-ads
 host, amp-api-search-edge.apps.apple.com, category-ads
@@ -2716,7 +2720,8 @@ host-suffix, me.com, category-ads
 host-suffix, myicloud.net, category-ads
 host-suffix, mylcloud.net, category-ads
 host-suffix, wwwicloud.com, category-ads
-host, www-cdn.icloud.com.akadns.net, category-ads
+host-suffix, icloud.com.akadns.net, category-ads
+host-suffix, icloud.com.edgekey.net, category-ads
 host-suffix, mask-api.icloud.com, category-ads
 host-suffix, mask-h2.icloud.com, category-ads
 host-suffix, mask.icloud.com, category-ads
