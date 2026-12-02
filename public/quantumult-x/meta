@@ -1,10 +1,5 @@
 host-suffix, atmeta.com, meta
-host-suffix, llama.com, meta
-host-suffix, meta.ai, meta
 host-suffix, meta.com, meta
-host-suffix, metaaiusercontent.com, meta
-host-suffix, metaaivm.com, meta
-host-suffix, muse.ai, meta
 host-suffix, aboutfacebook.com, meta
 host-suffix, accessfacebookfromschool.com, meta
 host-suffix, acebooik.com, meta
@@ -524,6 +519,14 @@ host-suffix, fbmessenger.com, meta
 host-suffix, m.me, meta
 host-suffix, messenger.com, meta
 host-suffix, nbabot.net, meta
+host-suffix, ai.meta.com, meta
+host-suffix, aidemos.meta.com, meta
+host-suffix, llama.com, meta
+host-suffix, meta.ai, meta
+host-suffix, metaaiusercontent.com, meta
+host-suffix, metaaivm.com, meta
+host-suffix, muse.ai, meta
+host-suffix, vibes.ai, meta
 host-suffix, binoculus.com, meta
 host-suffix, buyoculus.com, meta
 host-suffix, ocul.us, meta

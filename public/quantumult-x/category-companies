@@ -5814,6 +5814,7 @@ host-suffix, vklive.app, category-companies
 host-suffix, vkvideo.ru, category-companies
 host-suffix, vkworkspace.kz, category-companies
 host-suffix, yclients.com, category-companies
+host-suffix, yclients.ru, category-companies
 host-suffix, xn--80asgb.xn--p1ai, category-companies
 host-suffix, xn--e1aigb.xn--p1ai, category-companies
 host-suffix, justveryok.com, category-companies
@@ -6100,12 +6101,7 @@ host-suffix, xn--80a9a4b.xn--p1ai, category-companies
 host-suffix, xn--80aj3b.xn--p1ai, category-companies
 host-suffix, xn--80arpq.xn--p1ai, category-companies
 host-suffix, atmeta.com, category-companies
-host-suffix, llama.com, category-companies
-host-suffix, meta.ai, category-companies
 host-suffix, meta.com, category-companies
-host-suffix, metaaiusercontent.com, category-companies
-host-suffix, metaaivm.com, category-companies
-host-suffix, muse.ai, category-companies
 host-suffix, aboutfacebook.com, category-companies
 host-suffix, accessfacebookfromschool.com, category-companies
 host-suffix, acebooik.com, category-companies
@@ -6625,6 +6621,14 @@ host-suffix, fbmessenger.com, category-companies
 host-suffix, m.me, category-companies
 host-suffix, messenger.com, category-companies
 host-suffix, nbabot.net, category-companies
+host-suffix, ai.meta.com, category-companies
+host-suffix, aidemos.meta.com, category-companies
+host-suffix, llama.com, category-companies
+host-suffix, meta.ai, category-companies
+host-suffix, metaaiusercontent.com, category-companies
+host-suffix, metaaivm.com, category-companies
+host-suffix, muse.ai, category-companies
+host-suffix, vibes.ai, category-companies
 host-suffix, binoculus.com, category-companies
 host-suffix, buyoculus.com, category-companies
 host-suffix, ocul.us, category-companies

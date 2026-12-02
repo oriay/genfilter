@@ -1,6 +1,7 @@
 host-suffix, tieba.baidu.com, category-social-media-cn
 host-suffix, tieba.com, category-social-media-cn
 host-suffix, baihe.com, category-social-media-cn
+host-suffix, vipbaihe.com, category-social-media-cn
 host-suffix, dandan818.com, category-social-media-cn
 host-suffix, dandanvoice.com, category-social-media-cn
 host-suffix, duoduo.link, category-social-media-cn
@@ -14,6 +15,7 @@ host-suffix, ixiaochuan.cn, category-social-media-cn
 host-suffix, xiaochuankeji.cn, category-social-media-cn
 host-suffix, zuiyou.tv, category-social-media-cn
 host-suffix, jiayuan.com, category-social-media-cn
+host-suffix, jyimg.com, category-social-media-cn
 host-suffix, maimai.cn, category-social-media-cn
 host-suffix, taou.com, category-social-media-cn
 host-suffix, qianliaowang.com, category-social-media-cn
@@ -38,6 +40,7 @@ host-suffix, hoopchina.com.cn, category-social-media-cn
 host-suffix, hupu.com, category-social-media-cn
 host-suffix, hupucdn.com, category-social-media-cn
 host-suffix, shihuo.cn, category-social-media-cn
+host-suffix, shihuocdn.cn, category-social-media-cn
 host-suffix, ivwen.com, category-social-media-cn
 host-suffix, meipian.cn, category-social-media-cn
 host-suffix, meipian.me, category-social-media-cn
