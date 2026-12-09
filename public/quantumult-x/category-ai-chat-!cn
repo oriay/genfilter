@@ -13,6 +13,8 @@ host-suffix, jasper.ai, category-ai-chat-!cn
 host-suffix, typesafe.ai, category-ai-chat-!cn
 host-suffix, kimi.ai, category-ai-chat-!cn
 host-suffix, moonshot.ai, category-ai-chat-!cn
+host-suffix, qwen.ai, category-ai-chat-!cn
+host-suffix, qwenlm.ai, category-ai-chat-!cn
 host-suffix, agentclientprotocol.com, category-ai-chat-!cn
 host-suffix, anythingllm.com, category-ai-chat-!cn
 host-suffix, arena.ai, category-ai-chat-!cn
