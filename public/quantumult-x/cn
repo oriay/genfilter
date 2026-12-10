@@ -2898,7 +2898,14 @@ host-suffix, qmniu.com, cn
 host-suffix, quehu.com, cn
 host-suffix, wtzw.com, cn
 host-suffix, qingting.fm, cn
+host-suffix, qingtingfm.com, cn
 host-suffix, qtfm.cn, cn
+host-suffix, ad-cdn.qingting.fm, cn
+host-suffix, ad-cdn.qtfm.cn, cn
+host-suffix, ad.qingting.fm, cn
+host-suffix, ad.qtfm.cn, cn
+host-suffix, adlaunch.qingting.fm, cn
+host-suffix, adlaunch.qtfm.cn, cn
 host-suffix, 13a.com, cn
 host-suffix, natfrp.com, cn
 host-suffix, frp-air.com, cn

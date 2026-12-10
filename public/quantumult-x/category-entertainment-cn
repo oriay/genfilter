@@ -764,7 +764,14 @@ host-suffix, qmniu.com, category-entertainment-cn
 host-suffix, quehu.com, category-entertainment-cn
 host-suffix, wtzw.com, category-entertainment-cn
 host-suffix, qingting.fm, category-entertainment-cn
+host-suffix, qingtingfm.com, category-entertainment-cn
 host-suffix, qtfm.cn, category-entertainment-cn
+host-suffix, ad-cdn.qingting.fm, category-entertainment-cn
+host-suffix, ad-cdn.qtfm.cn, category-entertainment-cn
+host-suffix, ad.qingting.fm, category-entertainment-cn
+host-suffix, ad.qtfm.cn, category-entertainment-cn
+host-suffix, adlaunch.qingting.fm, category-entertainment-cn
+host-suffix, adlaunch.qtfm.cn, category-entertainment-cn
 host-suffix, 13a.com, category-entertainment-cn
 host-suffix, natfrp.com, category-entertainment-cn
 host-suffix, frp-air.com, category-entertainment-cn

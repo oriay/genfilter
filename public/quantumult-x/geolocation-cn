@@ -2850,7 +2850,14 @@ host-suffix, qmniu.com, geolocation-cn
 host-suffix, quehu.com, geolocation-cn
 host-suffix, wtzw.com, geolocation-cn
 host-suffix, qingting.fm, geolocation-cn
+host-suffix, qingtingfm.com, geolocation-cn
 host-suffix, qtfm.cn, geolocation-cn
+host-suffix, ad-cdn.qingting.fm, geolocation-cn
+host-suffix, ad-cdn.qtfm.cn, geolocation-cn
+host-suffix, ad.qingting.fm, geolocation-cn
+host-suffix, ad.qtfm.cn, geolocation-cn
+host-suffix, adlaunch.qingting.fm, geolocation-cn
+host-suffix, adlaunch.qtfm.cn, geolocation-cn
 host-suffix, 13a.com, geolocation-cn
 host-suffix, natfrp.com, geolocation-cn
 host-suffix, frp-air.com, geolocation-cn
