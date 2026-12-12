@@ -14,6 +14,7 @@ host-suffix, typesafe.ai, category-ai-chat-!cn
 host-suffix, kimi.ai, category-ai-chat-!cn
 host-suffix, moonshot.ai, category-ai-chat-!cn
 host-suffix, qwen.ai, category-ai-chat-!cn
+host-suffix, qwen.com, category-ai-chat-!cn
 host-suffix, qwenlm.ai, category-ai-chat-!cn
 host-suffix, agentclientprotocol.com, category-ai-chat-!cn
 host-suffix, anythingllm.com, category-ai-chat-!cn
@@ -118,8 +119,11 @@ host-suffix, generativelanguage.googleapis.com, category-ai-chat-!cn
 host-suffix, proactivebackend-pa.googleapis.com, category-ai-chat-!cn
 host-suffix, robinfrontend-pa.googleapis.com, category-ai-chat-!cn
 host, ai.google.dev, category-ai-chat-!cn
+host, alkalicore-pa.clients.google.com, category-ai-chat-!cn
 host, alkalicore-pa.clients6.google.com, category-ai-chat-!cn
+host, alkalimakersuite-pa.clients.google.com, category-ai-chat-!cn
 host, alkalimakersuite-pa.clients6.google.com, category-ai-chat-!cn
+host, webchannel-alkalimakersuite-pa.clients.google.com, category-ai-chat-!cn
 host, webchannel-alkalimakersuite-pa.clients6.google.com, category-ai-chat-!cn
 host-suffix, generativeai.google, category-ai-chat-!cn
 host-suffix, makersuite.google.com, category-ai-chat-!cn
@@ -151,13 +155,17 @@ host-suffix, labs.google.com, category-ai-chat-!cn
 host-suffix, flow.google, category-ai-chat-!cn
 host-suffix, flow.google.com, category-ai-chat-!cn
 host-suffix, aisandbox-pa.googleapis.com, category-ai-chat-!cn
+host, aicode.clients.google.com, category-ai-chat-!cn
+host, aicode.clients6.google.com, category-ai-chat-!cn
 host-suffix, aicode.googleapis.com, category-ai-chat-!cn
 host-suffix, aida.googleapis.com, category-ai-chat-!cn
 host-suffix, opal.google, category-ai-chat-!cn
 host-suffix, opal.google.com, category-ai-chat-!cn
 host, antigravity-pa.googleapis.com, category-ai-chat-!cn
 host, antigravity.googleapis.com, category-ai-chat-!cn
+host, antigravity.static.usercontent.goog, category-ai-chat-!cn
 host-suffix, antigravity.google, category-ai-chat-!cn
+host-suffix, antigravity.google.com, category-ai-chat-!cn
 host-suffix, antigravity-unleash.goog, category-ai-chat-!cn
 host-suffix, stitch.withgoogle.com, category-ai-chat-!cn
 host-suffix, gemma.ai, category-ai-chat-!cn

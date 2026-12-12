@@ -612,6 +612,10 @@ host-suffix, getsentry.com, category-dev
 host-suffix, sentry.dev, category-dev
 host-suffix, sentry.io, category-dev
 host-suffix, sentry-cdn.com, category-dev
+host-suffix, sourceforge.com, category-dev
+host-suffix, sourceforge.net, category-dev
+host-suffix, sf.net, category-dev
+host-suffix, fsdn.com, category-dev
 host-suffix, sourcehut.org, category-dev
 host-suffix, sr.ht, category-dev
 host-suffix, askubuntu.com, category-dev
