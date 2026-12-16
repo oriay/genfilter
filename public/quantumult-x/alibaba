@@ -240,6 +240,7 @@ host-suffix, lingxigames.com, alibaba
 host-suffix, alibabadns.com, alibaba
 host-suffix, alicdn.com, alibaba
 host-suffix, alicloudapi.com, alibaba
+host-suffix, alicloudccp.com, alibaba
 host-suffix, alidayu.com, alibaba
 host-suffix, alidns.com, alibaba
 host-suffix, aligfwaf.com, alibaba
@@ -326,7 +327,6 @@ host-suffix, atanx2.alicdn.com, alibaba
 host-suffix, baichuan-sdk.alicdn.com, alibaba
 host-suffix, nbsdk-baichuan.alicdn.com, alibaba
 host-suffix, tce.alicdn.com, alibaba
-host-suffix, alicloudccp.com, alibaba
 host-suffix, alipan.com, alibaba
 host-suffix, aliyundrive.cloud, alibaba
 host-suffix, aliyundrive.com, alibaba

@@ -151,6 +151,7 @@ host-suffix, yomabank.com, category-finance
 host-suffix, ysx-mm.com, category-finance
 host-suffix, alfa.me, category-finance
 host-suffix, alfabank.ru, category-finance
+host-suffix, alfabank.sale, category-finance
 host-suffix, alfabank.st, category-finance
 host-suffix, alfadirect.ru, category-finance
 host-suffix, myapelsin.ru, category-finance
@@ -469,6 +470,7 @@ host-suffix, t-investlab.ru, category-finance
 host-suffix, t-j.ru, category-finance
 host-suffix, t-ofp.ru, category-finance
 host-suffix, t-pulse.ru, category-finance
+host-suffix, t-static-wv.ru, category-finance
 host-suffix, t-static.ru, category-finance
 host-suffix, t-stekovka.ru, category-finance
 host-suffix, t-tech.dev, category-finance
@@ -478,6 +480,7 @@ host-suffix, t-technologies.ru, category-finance
 host-suffix, t-tolk.ru, category-finance
 host-suffix, t.finance, category-finance
 host-suffix, tb-esim.ru, category-finance
+host-suffix, tb.ru, category-finance
 host-suffix, tbank-online.com, category-finance
 host-suffix, tbank.ru, category-finance
 host-suffix, tconf.ru, category-finance

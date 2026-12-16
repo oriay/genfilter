@@ -1,4 +1,3 @@
-host-suffix, 51.la, category-ads-and-telemetry
 host-suffix, 51y5.net, category-ads-and-telemetry
 host-suffix, a.adtng.com, category-ads-and-telemetry
 host-suffix, aaxads.com, category-ads-and-telemetry
@@ -16,7 +15,6 @@ host-suffix, cdn.banclip.com, category-ads-and-telemetry
 host-suffix, cfts1tifqr.com, category-ads-and-telemetry
 host-suffix, contentabc.com, category-ads-and-telemetry
 host-suffix, cretgate.com, category-ads-and-telemetry
-host-suffix, data.flurry.com, category-ads-and-telemetry
 host-suffix, decide.mixpanel.com, category-ads-and-telemetry
 host-suffix, emogi.com, category-ads-and-telemetry
 host-suffix, ero-advertising.com, category-ads-and-telemetry
@@ -619,6 +617,7 @@ host-suffix, lingxigames.com, category-ads-and-telemetry
 host-suffix, alibabadns.com, category-ads-and-telemetry
 host-suffix, alicdn.com, category-ads-and-telemetry
 host-suffix, alicloudapi.com, category-ads-and-telemetry
+host-suffix, alicloudccp.com, category-ads-and-telemetry
 host-suffix, alidayu.com, category-ads-and-telemetry
 host-suffix, alidns.com, category-ads-and-telemetry
 host-suffix, aligfwaf.com, category-ads-and-telemetry
@@ -705,7 +704,6 @@ host-suffix, atanx2.alicdn.com, category-ads-and-telemetry
 host-suffix, baichuan-sdk.alicdn.com, category-ads-and-telemetry
 host-suffix, nbsdk-baichuan.alicdn.com, category-ads-and-telemetry
 host-suffix, tce.alicdn.com, category-ads-and-telemetry
-host-suffix, alicloudccp.com, category-ads-and-telemetry
 host-suffix, alipan.com, category-ads-and-telemetry
 host-suffix, aliyundrive.cloud, category-ads-and-telemetry
 host-suffix, aliyundrive.com, category-ads-and-telemetry
@@ -4942,6 +4940,7 @@ host-suffix, doubleclick-cn.net, category-ads-and-telemetry
 host-suffix, doubleclick.cn, category-ads-and-telemetry
 host-suffix, doubleclick.com, category-ads-and-telemetry
 host-suffix, doubleclick.net, category-ads-and-telemetry
+host-suffix, doubleclick.ne.jp, category-ads-and-telemetry
 host-suffix, fcmatch.google.com, category-ads-and-telemetry
 host-suffix, google-analytics-cn.com, category-ads-and-telemetry
 host-suffix, google-analytics.com, category-ads-and-telemetry
@@ -5253,6 +5252,7 @@ host-suffix, antigravity.google.com, category-ads-and-telemetry
 host-suffix, antigravity-unleash.goog, category-ads-and-telemetry
 host-suffix, stitch.withgoogle.com, category-ads-and-telemetry
 host-suffix, gemma.ai, category-ads-and-telemetry
+host-suffix, g.ai, category-ads-and-telemetry
 host-suffix, googleplay.com, category-ads-and-telemetry
 host-suffix, play-fe.googleapis.com, category-ads-and-telemetry
 host-suffix, play-games.googleusercontent.com, category-ads-and-telemetry
@@ -5393,6 +5393,7 @@ host-suffix, googlevideo.com, category-ads-and-telemetry
 host-suffix, wide-youtube.l.google.com, category-ads-and-telemetry
 host-suffix, withyoutube.com, category-ads-and-telemetry
 host-suffix, youtu.be, category-ads-and-telemetry
+host-suffix, youtube-3rd-party.com, category-ads-and-telemetry
 host-suffix, youtube-nocookie.com, category-ads-and-telemetry
 host-suffix, youtube-ui.l.google.com, category-ads-and-telemetry
 host-suffix, youtube.ae, category-ads-and-telemetry
@@ -10023,6 +10024,8 @@ host-suffix, zuoyebang.com, category-ads-and-telemetry
 host-suffix, zybang.com, category-ads-and-telemetry
 host-suffix, kuaiduizuoye.com, category-ads-and-telemetry
 host-suffix, syh.zybang.com, category-ads-and-telemetry
+host-suffix, 51.la, category-ads-and-telemetry
+host-suffix, flurry.com, category-ads-and-telemetry
 host-suffix, ac.fun, category-ads-and-telemetry
 host-suffix, acfun.cn, category-ads-and-telemetry
 host-suffix, acfun.net, category-ads-and-telemetry
@@ -10614,6 +10617,7 @@ host-suffix, lingxigames.com, category-ads-and-telemetry
 host-suffix, alibabadns.com, category-ads-and-telemetry
 host-suffix, alicdn.com, category-ads-and-telemetry
 host-suffix, alicloudapi.com, category-ads-and-telemetry
+host-suffix, alicloudccp.com, category-ads-and-telemetry
 host-suffix, alidayu.com, category-ads-and-telemetry
 host-suffix, alidns.com, category-ads-and-telemetry
 host-suffix, aligfwaf.com, category-ads-and-telemetry
@@ -10700,7 +10704,6 @@ host-suffix, atanx2.alicdn.com, category-ads-and-telemetry
 host-suffix, baichuan-sdk.alicdn.com, category-ads-and-telemetry
 host-suffix, nbsdk-baichuan.alicdn.com, category-ads-and-telemetry
 host-suffix, tce.alicdn.com, category-ads-and-telemetry
-host-suffix, alicloudccp.com, category-ads-and-telemetry
 host-suffix, alipan.com, category-ads-and-telemetry
 host-suffix, aliyundrive.cloud, category-ads-and-telemetry
 host-suffix, aliyundrive.com, category-ads-and-telemetry
@@ -10844,6 +10847,7 @@ host-suffix, ykad-data.youku.com, category-ads-and-telemetry
 host-suffix, alibabadns.com, category-ads-and-telemetry
 host-suffix, alicdn.com, category-ads-and-telemetry
 host-suffix, alicloudapi.com, category-ads-and-telemetry
+host-suffix, alicloudccp.com, category-ads-and-telemetry
 host-suffix, alidayu.com, category-ads-and-telemetry
 host-suffix, alidns.com, category-ads-and-telemetry
 host-suffix, aligfwaf.com, category-ads-and-telemetry

@@ -280,6 +280,7 @@ host-suffix, lingxigames.com, category-cn-expat
 host-suffix, alibabadns.com, category-cn-expat
 host-suffix, alicdn.com, category-cn-expat
 host-suffix, alicloudapi.com, category-cn-expat
+host-suffix, alicloudccp.com, category-cn-expat
 host-suffix, alidayu.com, category-cn-expat
 host-suffix, alidns.com, category-cn-expat
 host-suffix, aligfwaf.com, category-cn-expat
@@ -366,7 +367,6 @@ host-suffix, atanx2.alicdn.com, category-cn-expat
 host-suffix, baichuan-sdk.alicdn.com, category-cn-expat
 host-suffix, nbsdk-baichuan.alicdn.com, category-cn-expat
 host-suffix, tce.alicdn.com, category-cn-expat
-host-suffix, alicloudccp.com, category-cn-expat
 host-suffix, alipan.com, category-cn-expat
 host-suffix, aliyundrive.cloud, category-cn-expat
 host-suffix, aliyundrive.com, category-cn-expat

@@ -517,6 +517,7 @@ host-suffix, doubleclick-cn.net, alphabet
 host-suffix, doubleclick.cn, alphabet
 host-suffix, doubleclick.com, alphabet
 host-suffix, doubleclick.net, alphabet
+host-suffix, doubleclick.ne.jp, alphabet
 host-suffix, fcmatch.google.com, alphabet
 host-suffix, google-analytics-cn.com, alphabet
 host-suffix, google-analytics.com, alphabet
@@ -828,6 +829,7 @@ host-suffix, antigravity.google.com, alphabet
 host-suffix, antigravity-unleash.goog, alphabet
 host-suffix, stitch.withgoogle.com, alphabet
 host-suffix, gemma.ai, alphabet
+host-suffix, g.ai, alphabet
 host-suffix, googleplay.com, alphabet
 host-suffix, play-fe.googleapis.com, alphabet
 host-suffix, play-games.googleusercontent.com, alphabet
@@ -968,6 +970,7 @@ host-suffix, googlevideo.com, alphabet
 host-suffix, wide-youtube.l.google.com, alphabet
 host-suffix, withyoutube.com, alphabet
 host-suffix, youtu.be, alphabet
+host-suffix, youtube-3rd-party.com, alphabet
 host-suffix, youtube-nocookie.com, alphabet
 host-suffix, youtube-ui.l.google.com, alphabet
 host-suffix, youtube.ae, alphabet

@@ -41,8 +41,8 @@ host-suffix, foto-planeta.com, category-ru
 host-suffix, gazfond-pn.ru, category-ru
 host-suffix, hostland.ru, category-ru
 host-suffix, litres.ru, category-ru
-host-suffix, meteoinfo.ru, category-ru
 host-suffix, megabitus.com, category-ru
+host-suffix, meteoinfo.ru, category-ru
 host-suffix, ngenix.net, category-ru
 host-suffix, nplus1.ru, category-ru
 host-suffix, ognihome.com, category-ru
@@ -55,10 +55,14 @@ host-suffix, robohall.tech, category-ru
 host-suffix, srv-hub.org, category-ru
 host-suffix, t1.cloud, category-ru
 host-suffix, taxsee.com, category-ru
+host-suffix, tiwi.pro, category-ru
 host-suffix, vigo.tech, category-ru
 host-suffix, vimu.tv, category-ru
 host-suffix, yourgood.app, category-ru
 host-suffix, zapishu.me, category-ru
+host-suffix, edna.id, category-ru
+host-suffix, edna.io, category-ru
+host-suffix, edna.ru, category-ru
 host-suffix, corp.express, category-ru
 host-suffix, express.ms, category-ru
 host-suffix, public.express, category-ru
@@ -91,6 +95,7 @@ host-suffix, devmachine.ai, category-ru
 host-suffix, gerwin.io, category-ru
 host-suffix, giga.chat, category-ru
 host-suffix, gptunnel.ru, category-ru
+host-suffix, kvantora.ai, category-ru
 host-suffix, polza.ai, category-ru
 host-suffix, robotext.io, category-ru
 host-suffix, rugpt.io, category-ru
@@ -317,6 +322,7 @@ host-suffix, melfm.ru, category-ru
 host-suffix, pishi-pravilno.ru, category-ru
 host-suffix, pravilno-pishem.ru, category-ru
 host-suffix, tak-pravilno.com, category-ru
+host-suffix, tomyo.app, category-ru
 host-suffix, altaiobr04.ru, category-ru
 host-suffix, chelyabinsk-sgo-edu-74.ru, category-ru
 host-suffix, hse.ru, category-ru
@@ -1888,9 +1894,14 @@ host-suffix, tildacdn.com, category-ru
 host-suffix, tildacdn.net, category-ru
 host-suffix, timeweb.cloud, category-ru
 host-suffix, timeweb.com, category-ru
+host-suffix, timeweb.org, category-ru
 host-suffix, timeweb.tech, category-ru
 host-suffix, timewebcloud.kz, category-ru
+host-suffix, tw1.ru, category-ru
+host-suffix, tw1.su, category-ru
+host-suffix, twc1.net, category-ru
 host-suffix, twcstorage.ru, category-ru
+host-suffix, webtm.ru, category-ru
 host-suffix, ucoz.ae, category-ru
 host-suffix, ucoz.club, category-ru
 host-suffix, ucoz.co, category-ru
@@ -2089,6 +2100,7 @@ host, kp-config-smart-tv.akamaized.net, category-ru
 host, kp-configs-smart-tv.s3.eu-central-1.amazonaws.com, category-ru
 host-suffix, alfa.me, category-ru
 host-suffix, alfabank.ru, category-ru
+host-suffix, alfabank.sale, category-ru
 host-suffix, alfabank.st, category-ru
 host-suffix, alfadirect.ru, category-ru
 host-suffix, myapelsin.ru, category-ru
@@ -2407,6 +2419,7 @@ host-suffix, t-investlab.ru, category-ru
 host-suffix, t-j.ru, category-ru
 host-suffix, t-ofp.ru, category-ru
 host-suffix, t-pulse.ru, category-ru
+host-suffix, t-static-wv.ru, category-ru
 host-suffix, t-static.ru, category-ru
 host-suffix, t-stekovka.ru, category-ru
 host-suffix, t-tech.dev, category-ru
@@ -2416,6 +2429,7 @@ host-suffix, t-technologies.ru, category-ru
 host-suffix, t-tolk.ru, category-ru
 host-suffix, t.finance, category-ru
 host-suffix, tb-esim.ru, category-ru
+host-suffix, tb.ru, category-ru
 host-suffix, tbank-online.com, category-ru
 host-suffix, tbank.ru, category-ru
 host-suffix, tconf.ru, category-ru

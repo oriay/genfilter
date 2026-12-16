@@ -1,4 +1,3 @@
-host-suffix, 51.la, category-ads
 host-suffix, 51y5.net, category-ads
 host-suffix, a.adtng.com, category-ads
 host-suffix, aaxads.com, category-ads
@@ -16,7 +15,6 @@ host-suffix, cdn.banclip.com, category-ads
 host-suffix, cfts1tifqr.com, category-ads
 host-suffix, contentabc.com, category-ads
 host-suffix, cretgate.com, category-ads
-host-suffix, data.flurry.com, category-ads
 host-suffix, decide.mixpanel.com, category-ads
 host-suffix, emogi.com, category-ads
 host-suffix, ero-advertising.com, category-ads
@@ -619,6 +617,7 @@ host-suffix, lingxigames.com, category-ads
 host-suffix, alibabadns.com, category-ads
 host-suffix, alicdn.com, category-ads
 host-suffix, alicloudapi.com, category-ads
+host-suffix, alicloudccp.com, category-ads
 host-suffix, alidayu.com, category-ads
 host-suffix, alidns.com, category-ads
 host-suffix, aligfwaf.com, category-ads
@@ -705,7 +704,6 @@ host-suffix, atanx2.alicdn.com, category-ads
 host-suffix, baichuan-sdk.alicdn.com, category-ads
 host-suffix, nbsdk-baichuan.alicdn.com, category-ads
 host-suffix, tce.alicdn.com, category-ads
-host-suffix, alicloudccp.com, category-ads
 host-suffix, alipan.com, category-ads
 host-suffix, aliyundrive.cloud, category-ads
 host-suffix, aliyundrive.com, category-ads
@@ -4942,6 +4940,7 @@ host-suffix, doubleclick-cn.net, category-ads
 host-suffix, doubleclick.cn, category-ads
 host-suffix, doubleclick.com, category-ads
 host-suffix, doubleclick.net, category-ads
+host-suffix, doubleclick.ne.jp, category-ads
 host-suffix, fcmatch.google.com, category-ads
 host-suffix, google-analytics-cn.com, category-ads
 host-suffix, google-analytics.com, category-ads
@@ -5253,6 +5252,7 @@ host-suffix, antigravity.google.com, category-ads
 host-suffix, antigravity-unleash.goog, category-ads
 host-suffix, stitch.withgoogle.com, category-ads
 host-suffix, gemma.ai, category-ads
+host-suffix, g.ai, category-ads
 host-suffix, googleplay.com, category-ads
 host-suffix, play-fe.googleapis.com, category-ads
 host-suffix, play-games.googleusercontent.com, category-ads
@@ -5393,6 +5393,7 @@ host-suffix, googlevideo.com, category-ads
 host-suffix, wide-youtube.l.google.com, category-ads
 host-suffix, withyoutube.com, category-ads
 host-suffix, youtu.be, category-ads
+host-suffix, youtube-3rd-party.com, category-ads
 host-suffix, youtube-nocookie.com, category-ads
 host-suffix, youtube-ui.l.google.com, category-ads
 host-suffix, youtube.ae, category-ads

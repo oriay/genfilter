@@ -815,7 +815,6 @@ host-suffix, 8264.com, cn
 host-suffix, 84399.com, cn
 host-suffix, 885.com, cn
 host-suffix, 8m2.net, cn
-host-suffix, 900.la, cn
 host-suffix, 900cha.com, cn
 host-suffix, 917.com, cn
 host-suffix, 91danji.com, cn
@@ -4105,7 +4104,6 @@ host-suffix, dns.iqiyi.com, cn
 host-suffix, dns.qiyipic.iqiyi.com, cn
 host-suffix, doh.iqiyi.com, cn
 host-suffix, hdns.ksyun.com, cn
-host-suffix, kuaishou.httpdns.pro, cn
 host-suffix, httpdns.meituan.com, cn
 host-suffix, httpdnsmultiapivip.meituan.com, cn
 host-suffix, httpdnsvip.meituan.com, cn
@@ -4119,6 +4117,7 @@ host-suffix, httpdns.ocloud.oppomobile.com, cn
 host-suffix, dns.weixin.qq.com, cn
 host-suffix, dns.weixin.qq.com.cn, cn
 host-suffix, httpdns.kg.qq.com, cn
+host-suffix, httpdns.pro, cn
 host-suffix, httpdns.ocloud.heytapmobi.com, cn
 host-suffix, httpdns.push.heytapmobi.com, cn
 host-suffix, apidns.kwd.inkuai.com, cn
@@ -4132,7 +4131,6 @@ host-suffix, httpdns.cctv.com, cn
 host-suffix, httpdns.danuoyi.tbcache.com, cn
 host-suffix, httpdns.gslb.yy.com, cn
 host-suffix, httpdns.kwd.inkuai.com, cn
-host-suffix, httpdns.pro, cn
 host-suffix, httpdns.volcengineapi.com, cn
 host-suffix, httpdns.yunxindns.com, cn
 host-suffix, httpdns.zhihu.com, cn
@@ -5977,7 +5975,6 @@ host-suffix, 116cd.com, cn
 host-suffix, 116cd.net, cn
 host-suffix, anxia.com, cn
 host-suffix, sq.cc, cn
-host-suffix, alicloudccp.com, cn
 host-suffix, alipan.com, cn
 host-suffix, aliyundrive.cloud, cn
 host-suffix, aliyundrive.com, cn
@@ -6489,6 +6486,7 @@ host-suffix, lingxigames.com, cn
 host-suffix, alibabadns.com, cn
 host-suffix, alicdn.com, cn
 host-suffix, alicloudapi.com, cn
+host-suffix, alicloudccp.com, cn
 host-suffix, alidayu.com, cn
 host-suffix, alidns.com, cn
 host-suffix, aligfwaf.com, cn
@@ -6575,7 +6573,6 @@ host-suffix, atanx2.alicdn.com, cn
 host-suffix, baichuan-sdk.alicdn.com, cn
 host-suffix, nbsdk-baichuan.alicdn.com, cn
 host-suffix, tce.alicdn.com, cn
-host-suffix, alicloudccp.com, cn
 host-suffix, alipan.com, cn
 host-suffix, aliyundrive.cloud, cn
 host-suffix, aliyundrive.com, cn

@@ -811,6 +811,7 @@ host-suffix, doubleclick-cn.net, category-companies
 host-suffix, doubleclick.cn, category-companies
 host-suffix, doubleclick.com, category-companies
 host-suffix, doubleclick.net, category-companies
+host-suffix, doubleclick.ne.jp, category-companies
 host-suffix, fcmatch.google.com, category-companies
 host-suffix, google-analytics-cn.com, category-companies
 host-suffix, google-analytics.com, category-companies
@@ -1122,6 +1123,7 @@ host-suffix, antigravity.google.com, category-companies
 host-suffix, antigravity-unleash.goog, category-companies
 host-suffix, stitch.withgoogle.com, category-companies
 host-suffix, gemma.ai, category-companies
+host-suffix, g.ai, category-companies
 host-suffix, googleplay.com, category-companies
 host-suffix, play-fe.googleapis.com, category-companies
 host-suffix, play-games.googleusercontent.com, category-companies
@@ -1262,6 +1264,7 @@ host-suffix, googlevideo.com, category-companies
 host-suffix, wide-youtube.l.google.com, category-companies
 host-suffix, withyoutube.com, category-companies
 host-suffix, youtu.be, category-companies
+host-suffix, youtube-3rd-party.com, category-companies
 host-suffix, youtube-nocookie.com, category-companies
 host-suffix, youtube-ui.l.google.com, category-companies
 host-suffix, youtube.ae, category-companies
@@ -8182,9 +8185,14 @@ host-suffix, tele2.ru, category-companies
 host-suffix, boringcompany.com, category-companies
 host-suffix, timeweb.cloud, category-companies
 host-suffix, timeweb.com, category-companies
+host-suffix, timeweb.org, category-companies
 host-suffix, timeweb.tech, category-companies
 host-suffix, timewebcloud.kz, category-companies
+host-suffix, tw1.ru, category-companies
+host-suffix, tw1.su, category-companies
+host-suffix, twc1.net, category-companies
 host-suffix, twcstorage.ru, category-companies
+host-suffix, webtm.ru, category-companies
 host-suffix, internetdownloadmanager.com, category-companies
 host-suffix, registeridm.com, category-companies
 host-suffix, tonec.com, category-companies

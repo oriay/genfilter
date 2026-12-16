@@ -100,6 +100,7 @@ host-suffix, syntx.ai, geolocation-!cn
 host-suffix, talkai.info, geolocation-!cn
 host-suffix, tapnow.ai, geolocation-!cn
 host-suffix, tripo3d.ai, geolocation-!cn
+host-suffix, undetectable.ai, geolocation-!cn
 host-suffix, ant.dev, geolocation-!cn
 host-suffix, anthropic.com, geolocation-!cn
 host-suffix, anthropic.team, geolocation-!cn
@@ -209,6 +210,7 @@ host-suffix, antigravity.google.com, geolocation-!cn
 host-suffix, antigravity-unleash.goog, geolocation-!cn
 host-suffix, stitch.withgoogle.com, geolocation-!cn
 host-suffix, gemma.ai, geolocation-!cn
+host-suffix, g.ai, geolocation-!cn
 host-suffix, groq.com, geolocation-!cn
 host-suffix, hf.co, geolocation-!cn
 host-suffix, hf.space, geolocation-!cn
@@ -1733,6 +1735,7 @@ host-suffix, yomabank.com, geolocation-!cn
 host-suffix, ysx-mm.com, geolocation-!cn
 host-suffix, alfa.me, geolocation-!cn
 host-suffix, alfabank.ru, geolocation-!cn
+host-suffix, alfabank.sale, geolocation-!cn
 host-suffix, alfabank.st, geolocation-!cn
 host-suffix, alfadirect.ru, geolocation-!cn
 host-suffix, myapelsin.ru, geolocation-!cn
@@ -2051,6 +2054,7 @@ host-suffix, t-investlab.ru, geolocation-!cn
 host-suffix, t-j.ru, geolocation-!cn
 host-suffix, t-ofp.ru, geolocation-!cn
 host-suffix, t-pulse.ru, geolocation-!cn
+host-suffix, t-static-wv.ru, geolocation-!cn
 host-suffix, t-static.ru, geolocation-!cn
 host-suffix, t-stekovka.ru, geolocation-!cn
 host-suffix, t-tech.dev, geolocation-!cn
@@ -2060,6 +2064,7 @@ host-suffix, t-technologies.ru, geolocation-!cn
 host-suffix, t-tolk.ru, geolocation-!cn
 host-suffix, t.finance, geolocation-!cn
 host-suffix, tb-esim.ru, geolocation-!cn
+host-suffix, tb.ru, geolocation-!cn
 host-suffix, tbank-online.com, geolocation-!cn
 host-suffix, tbank.ru, geolocation-!cn
 host-suffix, tconf.ru, geolocation-!cn
@@ -7697,6 +7702,7 @@ host-suffix, googlevideo.com, geolocation-!cn
 host-suffix, wide-youtube.l.google.com, geolocation-!cn
 host-suffix, withyoutube.com, geolocation-!cn
 host-suffix, youtu.be, geolocation-!cn
+host-suffix, youtube-3rd-party.com, geolocation-!cn
 host-suffix, youtube-nocookie.com, geolocation-!cn
 host-suffix, youtube-ui.l.google.com, geolocation-!cn
 host-suffix, youtube.ae, geolocation-!cn
@@ -17582,7 +17588,8 @@ host-suffix, notion.new, geolocation-!cn
 host-suffix, notion.site, geolocation-!cn
 host-suffix, notion.so, geolocation-!cn
 host-suffix, notionusercontent.com, geolocation-!cn
-host-suffix, domain:okaapps.com, geolocation-!cn
+host-suffix, okaapps.com, geolocation-!cn
+host-suffix, zh.okaapps.com, geolocation-!cn
 host-suffix, opencollective.com, geolocation-!cn
 host-suffix, omaps.app, geolocation-!cn
 host-suffix, organicmaps.app, geolocation-!cn
@@ -19232,6 +19239,7 @@ host-suffix, doubleclick-cn.net, geolocation-!cn
 host-suffix, doubleclick.cn, geolocation-!cn
 host-suffix, doubleclick.com, geolocation-!cn
 host-suffix, doubleclick.net, geolocation-!cn
+host-suffix, doubleclick.ne.jp, geolocation-!cn
 host-suffix, fcmatch.google.com, geolocation-!cn
 host-suffix, google-analytics-cn.com, geolocation-!cn
 host-suffix, google-analytics.com, geolocation-!cn
@@ -19543,6 +19551,7 @@ host-suffix, antigravity.google.com, geolocation-!cn
 host-suffix, antigravity-unleash.goog, geolocation-!cn
 host-suffix, stitch.withgoogle.com, geolocation-!cn
 host-suffix, gemma.ai, geolocation-!cn
+host-suffix, g.ai, geolocation-!cn
 host-suffix, googleplay.com, geolocation-!cn
 host-suffix, play-fe.googleapis.com, geolocation-!cn
 host-suffix, play-games.googleusercontent.com, geolocation-!cn
@@ -19683,6 +19692,7 @@ host-suffix, googlevideo.com, geolocation-!cn
 host-suffix, wide-youtube.l.google.com, geolocation-!cn
 host-suffix, withyoutube.com, geolocation-!cn
 host-suffix, youtu.be, geolocation-!cn
+host-suffix, youtube-3rd-party.com, geolocation-!cn
 host-suffix, youtube-nocookie.com, geolocation-!cn
 host-suffix, youtube-ui.l.google.com, geolocation-!cn
 host-suffix, youtube.ae, geolocation-!cn
@@ -26603,9 +26613,14 @@ host-suffix, tele2.ru, geolocation-!cn
 host-suffix, boringcompany.com, geolocation-!cn
 host-suffix, timeweb.cloud, geolocation-!cn
 host-suffix, timeweb.com, geolocation-!cn
+host-suffix, timeweb.org, geolocation-!cn
 host-suffix, timeweb.tech, geolocation-!cn
 host-suffix, timewebcloud.kz, geolocation-!cn
+host-suffix, tw1.ru, geolocation-!cn
+host-suffix, tw1.su, geolocation-!cn
+host-suffix, twc1.net, geolocation-!cn
 host-suffix, twcstorage.ru, geolocation-!cn
+host-suffix, webtm.ru, geolocation-!cn
 host-suffix, internetdownloadmanager.com, geolocation-!cn
 host-suffix, registeridm.com, geolocation-!cn
 host-suffix, tonec.com, geolocation-!cn

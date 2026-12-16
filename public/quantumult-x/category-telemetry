@@ -1,3 +1,5 @@
+host-suffix, 51.la, category-telemetry
+host-suffix, flurry.com, category-telemetry
 host-suffix, ac.fun, category-telemetry
 host-suffix, acfun.cn, category-telemetry
 host-suffix, acfun.net, category-telemetry
@@ -589,6 +591,7 @@ host-suffix, lingxigames.com, category-telemetry
 host-suffix, alibabadns.com, category-telemetry
 host-suffix, alicdn.com, category-telemetry
 host-suffix, alicloudapi.com, category-telemetry
+host-suffix, alicloudccp.com, category-telemetry
 host-suffix, alidayu.com, category-telemetry
 host-suffix, alidns.com, category-telemetry
 host-suffix, aligfwaf.com, category-telemetry
@@ -675,7 +678,6 @@ host-suffix, atanx2.alicdn.com, category-telemetry
 host-suffix, baichuan-sdk.alicdn.com, category-telemetry
 host-suffix, nbsdk-baichuan.alicdn.com, category-telemetry
 host-suffix, tce.alicdn.com, category-telemetry
-host-suffix, alicloudccp.com, category-telemetry
 host-suffix, alipan.com, category-telemetry
 host-suffix, aliyundrive.cloud, category-telemetry
 host-suffix, aliyundrive.com, category-telemetry
@@ -819,6 +821,7 @@ host-suffix, ykad-data.youku.com, category-telemetry
 host-suffix, alibabadns.com, category-telemetry
 host-suffix, alicdn.com, category-telemetry
 host-suffix, alicloudapi.com, category-telemetry
+host-suffix, alicloudccp.com, category-telemetry
 host-suffix, alidayu.com, category-telemetry
 host-suffix, alidns.com, category-telemetry
 host-suffix, aligfwaf.com, category-telemetry

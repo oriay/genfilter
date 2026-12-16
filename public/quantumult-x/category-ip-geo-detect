@@ -1652,6 +1652,7 @@ host, myip.sdu.dk, category-ip-geo-detect
 host, myip.serverplus.tw, category-ip-geo-detect
 host, myip.telespex.com, category-ip-geo-detect
 host, myip.valkos.by, category-ip-geo-detect
+host, stat.ripe.net, category-ip-geo-detect
 host, twojeip.wp.pl, category-ip-geo-detect
 host, v6ip.mail.ru, category-ip-geo-detect
 host, v6test.ipgg.cn, category-ip-geo-detect

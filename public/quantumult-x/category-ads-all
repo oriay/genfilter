@@ -19,7 +19,6 @@ host-suffix, sigmob.com, category-ads-all
 host-suffix, spotxchange.com, category-ads-all
 host-suffix, unimhk.com, category-ads-all
 host-suffix, upapi.net, category-ads-all
-host-suffix, 51.la, category-ads-all
 host-suffix, 51y5.net, category-ads-all
 host-suffix, a.adtng.com, category-ads-all
 host-suffix, aaxads.com, category-ads-all
@@ -37,7 +36,6 @@ host-suffix, cdn.banclip.com, category-ads-all
 host-suffix, cfts1tifqr.com, category-ads-all
 host-suffix, contentabc.com, category-ads-all
 host-suffix, cretgate.com, category-ads-all
-host-suffix, data.flurry.com, category-ads-all
 host-suffix, decide.mixpanel.com, category-ads-all
 host-suffix, emogi.com, category-ads-all
 host-suffix, ero-advertising.com, category-ads-all
@@ -640,6 +638,7 @@ host-suffix, lingxigames.com, category-ads-all
 host-suffix, alibabadns.com, category-ads-all
 host-suffix, alicdn.com, category-ads-all
 host-suffix, alicloudapi.com, category-ads-all
+host-suffix, alicloudccp.com, category-ads-all
 host-suffix, alidayu.com, category-ads-all
 host-suffix, alidns.com, category-ads-all
 host-suffix, aligfwaf.com, category-ads-all
@@ -726,7 +725,6 @@ host-suffix, atanx2.alicdn.com, category-ads-all
 host-suffix, baichuan-sdk.alicdn.com, category-ads-all
 host-suffix, nbsdk-baichuan.alicdn.com, category-ads-all
 host-suffix, tce.alicdn.com, category-ads-all
-host-suffix, alicloudccp.com, category-ads-all
 host-suffix, alipan.com, category-ads-all
 host-suffix, aliyundrive.cloud, category-ads-all
 host-suffix, aliyundrive.com, category-ads-all
@@ -4963,6 +4961,7 @@ host-suffix, doubleclick-cn.net, category-ads-all
 host-suffix, doubleclick.cn, category-ads-all
 host-suffix, doubleclick.com, category-ads-all
 host-suffix, doubleclick.net, category-ads-all
+host-suffix, doubleclick.ne.jp, category-ads-all
 host-suffix, fcmatch.google.com, category-ads-all
 host-suffix, google-analytics-cn.com, category-ads-all
 host-suffix, google-analytics.com, category-ads-all
@@ -5274,6 +5273,7 @@ host-suffix, antigravity.google.com, category-ads-all
 host-suffix, antigravity-unleash.goog, category-ads-all
 host-suffix, stitch.withgoogle.com, category-ads-all
 host-suffix, gemma.ai, category-ads-all
+host-suffix, g.ai, category-ads-all
 host-suffix, googleplay.com, category-ads-all
 host-suffix, play-fe.googleapis.com, category-ads-all
 host-suffix, play-games.googleusercontent.com, category-ads-all
@@ -5414,6 +5414,7 @@ host-suffix, googlevideo.com, category-ads-all
 host-suffix, wide-youtube.l.google.com, category-ads-all
 host-suffix, withyoutube.com, category-ads-all
 host-suffix, youtu.be, category-ads-all
+host-suffix, youtube-3rd-party.com, category-ads-all
 host-suffix, youtube-nocookie.com, category-ads-all
 host-suffix, youtube-ui.l.google.com, category-ads-all
 host-suffix, youtube.ae, category-ads-all

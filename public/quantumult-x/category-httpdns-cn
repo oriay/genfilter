@@ -16,7 +16,6 @@ host-suffix, dns.iqiyi.com, category-httpdns-cn
 host-suffix, dns.qiyipic.iqiyi.com, category-httpdns-cn
 host-suffix, doh.iqiyi.com, category-httpdns-cn
 host-suffix, hdns.ksyun.com, category-httpdns-cn
-host-suffix, kuaishou.httpdns.pro, category-httpdns-cn
 host-suffix, httpdns.meituan.com, category-httpdns-cn
 host-suffix, httpdnsmultiapivip.meituan.com, category-httpdns-cn
 host-suffix, httpdnsvip.meituan.com, category-httpdns-cn
@@ -30,6 +29,7 @@ host-suffix, httpdns.ocloud.oppomobile.com, category-httpdns-cn
 host-suffix, dns.weixin.qq.com, category-httpdns-cn
 host-suffix, dns.weixin.qq.com.cn, category-httpdns-cn
 host-suffix, httpdns.kg.qq.com, category-httpdns-cn
+host-suffix, httpdns.pro, category-httpdns-cn
 host-suffix, httpdns.ocloud.heytapmobi.com, category-httpdns-cn
 host-suffix, httpdns.push.heytapmobi.com, category-httpdns-cn
 host-suffix, apidns.kwd.inkuai.com, category-httpdns-cn
@@ -43,7 +43,6 @@ host-suffix, httpdns.cctv.com, category-httpdns-cn
 host-suffix, httpdns.danuoyi.tbcache.com, category-httpdns-cn
 host-suffix, httpdns.gslb.yy.com, category-httpdns-cn
 host-suffix, httpdns.kwd.inkuai.com, category-httpdns-cn
-host-suffix, httpdns.pro, category-httpdns-cn
 host-suffix, httpdns.volcengineapi.com, category-httpdns-cn
 host-suffix, httpdns.yunxindns.com, category-httpdns-cn
 host-suffix, httpdns.zhihu.com, category-httpdns-cn

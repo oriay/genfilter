@@ -19,7 +19,6 @@ DOMAIN-SUFFIX,sigmob.com
 DOMAIN-SUFFIX,spotxchange.com
 DOMAIN-SUFFIX,unimhk.com
 DOMAIN-SUFFIX,upapi.net
-DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,51y5.net
 DOMAIN-SUFFIX,a.adtng.com
 DOMAIN-SUFFIX,aaxads.com
@@ -37,7 +36,6 @@ DOMAIN-SUFFIX,cdn.banclip.com
 DOMAIN-SUFFIX,cfts1tifqr.com
 DOMAIN-SUFFIX,contentabc.com
 DOMAIN-SUFFIX,cretgate.com
-DOMAIN-SUFFIX,data.flurry.com
 DOMAIN-SUFFIX,decide.mixpanel.com
 DOMAIN-SUFFIX,emogi.com
 DOMAIN-SUFFIX,ero-advertising.com
@@ -640,6 +638,7 @@ DOMAIN-SUFFIX,lingxigames.com
 DOMAIN-SUFFIX,alibabadns.com
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,alicloudapi.com
+DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN-SUFFIX,alidayu.com
 DOMAIN-SUFFIX,alidns.com
 DOMAIN-SUFFIX,aligfwaf.com
@@ -726,7 +725,6 @@ DOMAIN-SUFFIX,atanx2.alicdn.com
 DOMAIN-SUFFIX,baichuan-sdk.alicdn.com
 DOMAIN-SUFFIX,nbsdk-baichuan.alicdn.com
 DOMAIN-SUFFIX,tce.alicdn.com
-DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,aliyundrive.cloud
 DOMAIN-SUFFIX,aliyundrive.com
@@ -4963,6 +4961,7 @@ DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,fcmatch.google.com
 DOMAIN-SUFFIX,google-analytics-cn.com
 DOMAIN-SUFFIX,google-analytics.com
@@ -5274,6 +5273,7 @@ DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,googleplay.com
 DOMAIN-SUFFIX,play-fe.googleapis.com
 DOMAIN-SUFFIX,play-games.googleusercontent.com
@@ -5414,6 +5414,7 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae
