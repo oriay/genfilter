@@ -1938,6 +1938,7 @@ host-suffix, oschina.net, geolocation-cn
 host-suffix, gitee.com, geolocation-cn
 host-suffix, gitee.io, geolocation-cn
 host-suffix, giteeusercontent.com, geolocation-cn
+host-suffix, moark.com, geolocation-cn
 host-suffix, pgyer.com, geolocation-cn
 host-suffix, tracup.com, geolocation-cn
 host-suffix, frontjs.com, geolocation-cn
@@ -5666,6 +5667,7 @@ host-suffix, happyshrimp.cn, geolocation-cn
 host-suffix, sleeplesshorizon.cn, geolocation-cn
 host-suffix, yiyan.baidu.com, geolocation-cn
 host-suffix, dumate.cn, geolocation-cn
+host-suffix, appmiaoda.com, geolocation-cn
 host-suffix, miaoda.cn, geolocation-cn
 host-suffix, mcpworld.com, geolocation-cn
 host-suffix, tiangong.cn, geolocation-cn
@@ -5701,6 +5703,7 @@ host-suffix, faxingbao.com, geolocation-cn
 host-suffix, kechuangai.com, geolocation-cn
 host-suffix, kling-ai.com, geolocation-cn
 host-suffix, klingai.com, geolocation-cn
+host-suffix, tabbit.com, geolocation-cn
 host-suffix, meta.law, geolocation-cn
 host-suffix, metaso.cn, geolocation-cn
 host-suffix, xiezuocat.com, geolocation-cn

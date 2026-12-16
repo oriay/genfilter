@@ -56,6 +56,7 @@ host-suffix, moonshot.ai, geolocation-!cn
 host-suffix, qwen.ai, geolocation-!cn
 host-suffix, qwen.com, geolocation-!cn
 host-suffix, qwenlm.ai, geolocation-!cn
+host-suffix, tabbit.ai, geolocation-!cn
 host-suffix, agentclientprotocol.com, geolocation-!cn
 host-suffix, anythingllm.com, geolocation-!cn
 host-suffix, arena.ai, geolocation-!cn
@@ -239,6 +240,7 @@ host-suffix, oaistatsig.com, geolocation-!cn
 host-suffix, oaiusercontent.com, geolocation-!cn
 host-suffix, openai.com, geolocation-!cn
 host-suffix, openai.org, geolocation-!cn
+host-suffix, openaifoundation.org, geolocation-!cn
 host-suffix, openaimerge.com, geolocation-!cn
 host-suffix, searchgpt.com, geolocation-!cn
 host-suffix, sora.com, geolocation-!cn

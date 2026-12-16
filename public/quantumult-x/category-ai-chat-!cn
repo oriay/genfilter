@@ -16,6 +16,7 @@ host-suffix, moonshot.ai, category-ai-chat-!cn
 host-suffix, qwen.ai, category-ai-chat-!cn
 host-suffix, qwen.com, category-ai-chat-!cn
 host-suffix, qwenlm.ai, category-ai-chat-!cn
+host-suffix, tabbit.ai, category-ai-chat-!cn
 host-suffix, agentclientprotocol.com, category-ai-chat-!cn
 host-suffix, anythingllm.com, category-ai-chat-!cn
 host-suffix, arena.ai, category-ai-chat-!cn
@@ -199,6 +200,7 @@ host-suffix, oaistatsig.com, category-ai-chat-!cn
 host-suffix, oaiusercontent.com, category-ai-chat-!cn
 host-suffix, openai.com, category-ai-chat-!cn
 host-suffix, openai.org, category-ai-chat-!cn
+host-suffix, openaifoundation.org, category-ai-chat-!cn
 host-suffix, openaimerge.com, category-ai-chat-!cn
 host-suffix, searchgpt.com, category-ai-chat-!cn
 host-suffix, sora.com, category-ai-chat-!cn

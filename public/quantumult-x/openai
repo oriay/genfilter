@@ -7,6 +7,7 @@ host-suffix, oaistatsig.com, openai
 host-suffix, oaiusercontent.com, openai
 host-suffix, openai.com, openai
 host-suffix, openai.org, openai
+host-suffix, openaifoundation.org, openai
 host-suffix, openaimerge.com, openai
 host-suffix, searchgpt.com, openai
 host-suffix, sora.com, openai

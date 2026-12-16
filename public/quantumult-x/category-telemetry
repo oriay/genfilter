@@ -4597,6 +4597,7 @@ host-suffix, oaistatsig.com, category-telemetry
 host-suffix, oaiusercontent.com, category-telemetry
 host-suffix, openai.com, category-telemetry
 host-suffix, openai.org, category-telemetry
+host-suffix, openaifoundation.org, category-telemetry
 host-suffix, openaimerge.com, category-telemetry
 host-suffix, searchgpt.com, category-telemetry
 host-suffix, sora.com, category-telemetry

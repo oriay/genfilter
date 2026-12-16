@@ -1542,6 +1542,7 @@ host-suffix, zistiip.sk, category-ip-geo-detect
 host, 2ip.kamensky-lab.ru, category-ip-geo-detect
 host, 2ip.telecom24.link, category-ip-geo-detect
 host, am.i.mullvad.net, category-ip-geo-detect
+host, api.beacondb.net, category-ip-geo-detect
 host, check.torproject.org, category-ip-geo-detect
 host, checkip.amazonaws.com, category-ip-geo-detect
 host, checkip.dns.he.net, category-ip-geo-detect
