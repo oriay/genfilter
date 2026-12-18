@@ -913,6 +913,7 @@ host-suffix, applemusicfestival.com, apple
 host-suffix, musickit.net, apple
 host-suffix, wwwapplemusic.com, apple
 host-suffix, music.apple.com, apple
+host, amp-api-edge.media.apple.com, apple
 host, amp-api-edge.music.apple.com, apple
 host, amp-api.music.apple.com, apple
 host, js-cdn.music.apple.com, apple
@@ -1688,6 +1689,7 @@ host, play-edge.itunes.apple.com, apple
 host, play.itunes.apple.com, apple
 host, podcasts.itunes.apple.com, apple
 host, radio.itunes.apple.com, apple
+host, sandbox.itunes.apple.com, apple
 host, se-edge.itunes.apple.com, apple
 host, se2.itunes.apple.com, apple
 host, search.itunes.apple.com, apple

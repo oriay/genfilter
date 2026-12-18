@@ -2640,6 +2640,7 @@ host-suffix, applemusicfestival.com, category-companies
 host-suffix, musickit.net, category-companies
 host-suffix, wwwapplemusic.com, category-companies
 host-suffix, music.apple.com, category-companies
+host, amp-api-edge.media.apple.com, category-companies
 host, amp-api-edge.music.apple.com, category-companies
 host, amp-api.music.apple.com, category-companies
 host, js-cdn.music.apple.com, category-companies
@@ -3415,6 +3416,7 @@ host, play-edge.itunes.apple.com, category-companies
 host, play.itunes.apple.com, category-companies
 host, podcasts.itunes.apple.com, category-companies
 host, radio.itunes.apple.com, category-companies
+host, sandbox.itunes.apple.com, category-companies
 host, se-edge.itunes.apple.com, category-companies
 host, se2.itunes.apple.com, category-companies
 host, search.itunes.apple.com, category-companies

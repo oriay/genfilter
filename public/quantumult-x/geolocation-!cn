@@ -6773,6 +6773,7 @@ host-suffix, applemusicfestival.com, geolocation-!cn
 host-suffix, musickit.net, geolocation-!cn
 host-suffix, wwwapplemusic.com, geolocation-!cn
 host-suffix, music.apple.com, geolocation-!cn
+host, amp-api-edge.media.apple.com, geolocation-!cn
 host, amp-api-edge.music.apple.com, geolocation-!cn
 host, amp-api.music.apple.com, geolocation-!cn
 host, js-cdn.music.apple.com, geolocation-!cn
@@ -7305,6 +7306,7 @@ host, play-edge.itunes.apple.com, geolocation-!cn
 host, play.itunes.apple.com, geolocation-!cn
 host, podcasts.itunes.apple.com, geolocation-!cn
 host, radio.itunes.apple.com, geolocation-!cn
+host, sandbox.itunes.apple.com, geolocation-!cn
 host, se-edge.itunes.apple.com, geolocation-!cn
 host, se2.itunes.apple.com, geolocation-!cn
 host, search.itunes.apple.com, geolocation-!cn
@@ -21070,6 +21072,7 @@ host-suffix, applemusicfestival.com, geolocation-!cn
 host-suffix, musickit.net, geolocation-!cn
 host-suffix, wwwapplemusic.com, geolocation-!cn
 host-suffix, music.apple.com, geolocation-!cn
+host, amp-api-edge.media.apple.com, geolocation-!cn
 host, amp-api-edge.music.apple.com, geolocation-!cn
 host, amp-api.music.apple.com, geolocation-!cn
 host, js-cdn.music.apple.com, geolocation-!cn
@@ -21845,6 +21848,7 @@ host, play-edge.itunes.apple.com, geolocation-!cn
 host, play.itunes.apple.com, geolocation-!cn
 host, podcasts.itunes.apple.com, geolocation-!cn
 host, radio.itunes.apple.com, geolocation-!cn
+host, sandbox.itunes.apple.com, geolocation-!cn
 host, se-edge.itunes.apple.com, geolocation-!cn
 host, se2.itunes.apple.com, geolocation-!cn
 host, search.itunes.apple.com, geolocation-!cn
