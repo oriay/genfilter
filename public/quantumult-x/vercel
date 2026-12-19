@@ -6,9 +6,12 @@ host-suffix, now.sh, vercel
 host-suffix, skills.sh, vercel
 host-suffix, static.fun, vercel
 host-suffix, title.sh, vercel
+host-suffix, turborepo.dev, vercel
 host-suffix, turborepo.org, vercel
 host-suffix, vercel-dns.com, vercel
+host-suffix, vercel-insights.com, vercel
 host-suffix, vercel-status.com, vercel
+host-suffix, vercel-storage.com, vercel
 host-suffix, vercel.app, vercel
 host-suffix, vercel.blog, vercel
 host-suffix, vercel.com, vercel
@@ -25,3 +28,5 @@ host-suffix, zeit-world.org, vercel
 host-suffix, zeit.co, vercel
 host-suffix, zeit.sh, vercel
 host-suffix, zeitworld.com, vercel
+host-suffix, v0.app, vercel
+host-suffix, v0.com, vercel
