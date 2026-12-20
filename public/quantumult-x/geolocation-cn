@@ -5667,10 +5667,11 @@ host-suffix, aorizon.cn, geolocation-cn
 host-suffix, happyhorse.cn, geolocation-cn
 host-suffix, happyshrimp.cn, geolocation-cn
 host-suffix, sleeplesshorizon.cn, geolocation-cn
-host-suffix, yiyan.baidu.com, geolocation-cn
+host-suffix, wenxin.baidu.com, geolocation-cn
 host-suffix, dumate.cn, geolocation-cn
 host-suffix, appmiaoda.com, geolocation-cn
 host-suffix, miaoda.cn, geolocation-cn
+host-suffix, faxingbao.com, geolocation-cn
 host-suffix, mcpworld.com, geolocation-cn
 host-suffix, tiangong.cn, geolocation-cn
 host-suffix, bigmodel.cn, geolocation-cn
@@ -5691,6 +5692,7 @@ host-suffix, codebuddy.cn, geolocation-cn
 host-suffix, workbuddy.cn, geolocation-cn
 host-suffix, workbuddy.host, geolocation-cn
 host-suffix, hunyuan.tencent.com, geolocation-cn
+host-suffix, marvis.qq.com, geolocation-cn
 host-suffix, yuanbao.tencent.com, geolocation-cn
 host-suffix, yuanqi.tencent.com, geolocation-cn
 host-suffix, baichuan-ai.com, geolocation-cn
@@ -5701,7 +5703,6 @@ host-suffix, n.cn, geolocation-cn
 host-suffix, namiso.com, geolocation-cn
 host, ai.zhaomi.cn, geolocation-cn
 host-suffix, miaoyanai.com, geolocation-cn
-host-suffix, faxingbao.com, geolocation-cn
 host-suffix, kechuangai.com, geolocation-cn
 host-suffix, kling-ai.com, geolocation-cn
 host-suffix, klingai.com, geolocation-cn
@@ -5731,6 +5732,10 @@ host-suffix, favonis.cloud, geolocation-cn
 host-suffix, favonis.com, geolocation-cn
 host-suffix, favonis.space, geolocation-cn
 host-suffix, ai-indeed.com, geolocation-cn
+host-suffix, stepfun.com, geolocation-cn
+host-suffix, hivoice.cn, geolocation-cn
+host-suffix, unisound.com, geolocation-cn
+host-suffix, yunzhisheng.cn, geolocation-cn
 host-suffix, askdiandian.com, geolocation-cn
 host-suffix, diandianlife.top, geolocation-cn
 host-suffix, deepseek.com, geolocation-cn
@@ -5781,6 +5786,8 @@ host-suffix, trae.com.cn, geolocation-cn
 host-suffix, trae.guru, geolocation-cn
 host-suffix, yoma.cn, geolocation-cn
 host-suffix, miaibox.com, geolocation-cn
+host-suffix, mimo.mi.com, geolocation-cn
+host-suffix, mimo.xiaomi.com, geolocation-cn
 host-suffix, xiaoaiassist.com, geolocation-cn
 host-suffix, xiaomimimo.com, geolocation-cn
 host-suffix, asklink.com, geolocation-cn
@@ -9493,6 +9500,8 @@ host-suffix, tracker.ai.xiaomi.com, geolocation-cn
 host-suffix, tracker.xiaomixiaoai.com, geolocation-cn
 host-suffix, tracking.miui.com, geolocation-cn
 host-suffix, miaibox.com, geolocation-cn
+host-suffix, mimo.mi.com, geolocation-cn
+host-suffix, mimo.xiaomi.com, geolocation-cn
 host-suffix, xiaoaiassist.com, geolocation-cn
 host-suffix, xiaomimimo.com, geolocation-cn
 host-suffix, account.xiaomi.com, geolocation-cn

@@ -9696,6 +9696,8 @@ host-suffix, tracker.ai.xiaomi.com, category-ads-all
 host-suffix, tracker.xiaomixiaoai.com, category-ads-all
 host-suffix, tracking.miui.com, category-ads-all
 host-suffix, miaibox.com, category-ads-all
+host-suffix, mimo.mi.com, category-ads-all
+host-suffix, mimo.xiaomi.com, category-ads-all
 host-suffix, xiaoaiassist.com, category-ads-all
 host-suffix, xiaomimimo.com, category-ads-all
 host-suffix, account.xiaomi.com, category-ads-all

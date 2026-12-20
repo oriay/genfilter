@@ -9675,6 +9675,8 @@ host-suffix, tracker.ai.xiaomi.com, category-ads-and-telemetry
 host-suffix, tracker.xiaomixiaoai.com, category-ads-and-telemetry
 host-suffix, tracking.miui.com, category-ads-and-telemetry
 host-suffix, miaibox.com, category-ads-and-telemetry
+host-suffix, mimo.mi.com, category-ads-and-telemetry
+host-suffix, mimo.xiaomi.com, category-ads-and-telemetry
 host-suffix, xiaoaiassist.com, category-ads-and-telemetry
 host-suffix, xiaomimimo.com, category-ads-and-telemetry
 host-suffix, account.xiaomi.com, category-ads-and-telemetry
@@ -16574,6 +16576,8 @@ host-suffix, tracker.ai.xiaomi.com, category-ads-and-telemetry
 host-suffix, tracker.xiaomixiaoai.com, category-ads-and-telemetry
 host-suffix, tracking.miui.com, category-ads-and-telemetry
 host-suffix, miaibox.com, category-ads-and-telemetry
+host-suffix, mimo.mi.com, category-ads-and-telemetry
+host-suffix, mimo.xiaomi.com, category-ads-and-telemetry
 host-suffix, xiaoaiassist.com, category-ads-and-telemetry
 host-suffix, xiaomimimo.com, category-ads-and-telemetry
 host-suffix, account.xiaomi.com, category-ads-and-telemetry

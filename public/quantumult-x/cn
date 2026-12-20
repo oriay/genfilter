@@ -5715,10 +5715,11 @@ host-suffix, aorizon.cn, cn
 host-suffix, happyhorse.cn, cn
 host-suffix, happyshrimp.cn, cn
 host-suffix, sleeplesshorizon.cn, cn
-host-suffix, yiyan.baidu.com, cn
+host-suffix, wenxin.baidu.com, cn
 host-suffix, dumate.cn, cn
 host-suffix, appmiaoda.com, cn
 host-suffix, miaoda.cn, cn
+host-suffix, faxingbao.com, cn
 host-suffix, mcpworld.com, cn
 host-suffix, tiangong.cn, cn
 host-suffix, bigmodel.cn, cn
@@ -5739,6 +5740,7 @@ host-suffix, codebuddy.cn, cn
 host-suffix, workbuddy.cn, cn
 host-suffix, workbuddy.host, cn
 host-suffix, hunyuan.tencent.com, cn
+host-suffix, marvis.qq.com, cn
 host-suffix, yuanbao.tencent.com, cn
 host-suffix, yuanqi.tencent.com, cn
 host-suffix, baichuan-ai.com, cn
@@ -5749,7 +5751,6 @@ host-suffix, n.cn, cn
 host-suffix, namiso.com, cn
 host, ai.zhaomi.cn, cn
 host-suffix, miaoyanai.com, cn
-host-suffix, faxingbao.com, cn
 host-suffix, kechuangai.com, cn
 host-suffix, kling-ai.com, cn
 host-suffix, klingai.com, cn
@@ -5779,6 +5780,10 @@ host-suffix, favonis.cloud, cn
 host-suffix, favonis.com, cn
 host-suffix, favonis.space, cn
 host-suffix, ai-indeed.com, cn
+host-suffix, stepfun.com, cn
+host-suffix, hivoice.cn, cn
+host-suffix, unisound.com, cn
+host-suffix, yunzhisheng.cn, cn
 host-suffix, askdiandian.com, cn
 host-suffix, diandianlife.top, cn
 host-suffix, deepseek.com, cn
@@ -5829,6 +5834,8 @@ host-suffix, trae.com.cn, cn
 host-suffix, trae.guru, cn
 host-suffix, yoma.cn, cn
 host-suffix, miaibox.com, cn
+host-suffix, mimo.mi.com, cn
+host-suffix, mimo.xiaomi.com, cn
 host-suffix, xiaoaiassist.com, cn
 host-suffix, xiaomimimo.com, cn
 host-suffix, asklink.com, cn
@@ -9541,6 +9548,8 @@ host-suffix, tracker.ai.xiaomi.com, cn
 host-suffix, tracker.xiaomixiaoai.com, cn
 host-suffix, tracking.miui.com, cn
 host-suffix, miaibox.com, cn
+host-suffix, mimo.mi.com, cn
+host-suffix, mimo.xiaomi.com, cn
 host-suffix, xiaoaiassist.com, cn
 host-suffix, xiaomimimo.com, cn
 host-suffix, account.xiaomi.com, cn

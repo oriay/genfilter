@@ -6545,6 +6545,8 @@ host-suffix, tracker.ai.xiaomi.com, category-telemetry
 host-suffix, tracker.xiaomixiaoai.com, category-telemetry
 host-suffix, tracking.miui.com, category-telemetry
 host-suffix, miaibox.com, category-telemetry
+host-suffix, mimo.mi.com, category-telemetry
+host-suffix, mimo.xiaomi.com, category-telemetry
 host-suffix, xiaoaiassist.com, category-telemetry
 host-suffix, xiaomimimo.com, category-telemetry
 host-suffix, account.xiaomi.com, category-telemetry

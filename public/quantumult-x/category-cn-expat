@@ -3561,6 +3561,8 @@ host-suffix, tracker.ai.xiaomi.com, category-cn-expat
 host-suffix, tracker.xiaomixiaoai.com, category-cn-expat
 host-suffix, tracking.miui.com, category-cn-expat
 host-suffix, miaibox.com, category-cn-expat
+host-suffix, mimo.mi.com, category-cn-expat
+host-suffix, mimo.xiaomi.com, category-cn-expat
 host-suffix, xiaoaiassist.com, category-cn-expat
 host-suffix, xiaomimimo.com, category-cn-expat
 host-suffix, account.xiaomi.com, category-cn-expat
