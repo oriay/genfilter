@@ -696,6 +696,7 @@ host-suffix, static.fun, category-dev
 host-suffix, title.sh, category-dev
 host-suffix, turborepo.dev, category-dev
 host-suffix, turborepo.org, category-dev
+host-suffix, vercel-analytics.com, category-dev
 host-suffix, vercel-dns.com, category-dev
 host-suffix, vercel-insights.com, category-dev
 host-suffix, vercel-status.com, category-dev
@@ -705,6 +706,7 @@ host-suffix, vercel.blog, category-dev
 host-suffix, vercel.com, category-dev
 host-suffix, vercel.dev, category-dev
 host-suffix, vercel.events, category-dev
+host-suffix, vercel.link, category-dev
 host-suffix, vercel.live, category-dev
 host-suffix, vercel.pub, category-dev
 host-suffix, vercel.sh, category-dev

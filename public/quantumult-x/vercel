@@ -8,6 +8,7 @@ host-suffix, static.fun, vercel
 host-suffix, title.sh, vercel
 host-suffix, turborepo.dev, vercel
 host-suffix, turborepo.org, vercel
+host-suffix, vercel-analytics.com, vercel
 host-suffix, vercel-dns.com, vercel
 host-suffix, vercel-insights.com, vercel
 host-suffix, vercel-status.com, vercel
@@ -17,6 +18,7 @@ host-suffix, vercel.blog, vercel
 host-suffix, vercel.com, vercel
 host-suffix, vercel.dev, vercel
 host-suffix, vercel.events, vercel
+host-suffix, vercel.link, vercel
 host-suffix, vercel.live, vercel
 host-suffix, vercel.pub, vercel
 host-suffix, vercel.sh, vercel
