@@ -6040,6 +6040,8 @@ host-suffix, xiaomengai.com, geolocation-cn
 host-suffix, allflow.cn, geolocation-cn
 host-suffix, flowus.cn, geolocation-cn
 host-suffix, geetest.com, geolocation-cn
+host-suffix, geevisit.com, geolocation-cn
+host-suffix, gsensebot.com, geolocation-cn
 host, geetest.datasink.sensorsdata.cn, geolocation-cn
 host-suffix, hanyi.com, geolocation-cn
 host-suffix, hanyi.com.cn, geolocation-cn
