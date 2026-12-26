@@ -1,1 +1,16 @@
-host-suffix, taboola.com, taboola
+host-suffix, <?xml, taboola
+host-suffix, <!DOCTYPE, taboola
+host-suffix, , taboola
+host-suffix, <html>, taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, , taboola
+host-suffix, </html>, taboola

@@ -1,1 +1,16 @@
-host-suffix, figma.com, figma
+host-suffix, <?xml, figma
+host-suffix, <!DOCTYPE, figma
+host-suffix, , figma
+host-suffix, <html>, figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, , figma
+host-suffix, </html>, figma

@@ -1,1 +1,16 @@
-host-suffix, temp-mail.org, temp-mail
+host-suffix, <?xml, temp-mail
+host-suffix, <!DOCTYPE, temp-mail
+host-suffix, , temp-mail
+host-suffix, <html>, temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, , temp-mail
+host-suffix, </html>, temp-mail

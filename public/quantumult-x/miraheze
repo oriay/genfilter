@@ -1,1 +1,16 @@
-host-suffix, miraheze.org, miraheze
+host-suffix, <?xml, miraheze
+host-suffix, <!DOCTYPE, miraheze
+host-suffix, , miraheze
+host-suffix, <html>, miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, , miraheze
+host-suffix, </html>, miraheze

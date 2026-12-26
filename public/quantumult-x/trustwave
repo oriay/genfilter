@@ -1,1 +1,16 @@
-host-suffix, trustwave.com, trustwave
+host-suffix, <?xml, trustwave
+host-suffix, <!DOCTYPE, trustwave
+host-suffix, , trustwave
+host-suffix, <html>, trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, , trustwave
+host-suffix, </html>, trustwave

@@ -1,1 +1,16 @@
-host-suffix, anandtech.com, anandtech
+host-suffix, <?xml, anandtech
+host-suffix, <!DOCTYPE, anandtech
+host-suffix, , anandtech
+host-suffix, <html>, anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, , anandtech
+host-suffix, </html>, anandtech

@@ -1,1 +1,16 @@
-host-suffix, evernote.com, evernote
+host-suffix, <?xml, evernote
+host-suffix, <!DOCTYPE, evernote
+host-suffix, , evernote
+host-suffix, <html>, evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, , evernote
+host-suffix, </html>, evernote

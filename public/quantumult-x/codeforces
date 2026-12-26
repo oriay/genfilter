@@ -1,1 +1,16 @@
-host-suffix, codeforces.com, codeforces
+host-suffix, <?xml, codeforces
+host-suffix, <!DOCTYPE, codeforces
+host-suffix, , codeforces
+host-suffix, <html>, codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, , codeforces
+host-suffix, </html>, codeforces

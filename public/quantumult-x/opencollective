@@ -1,1 +1,16 @@
-host-suffix, opencollective.com, opencollective
+host-suffix, <?xml, opencollective
+host-suffix, <!DOCTYPE, opencollective
+host-suffix, , opencollective
+host-suffix, <html>, opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, , opencollective
+host-suffix, </html>, opencollective
