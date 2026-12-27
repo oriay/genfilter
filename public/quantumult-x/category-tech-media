@@ -12,13 +12,6 @@ host-suffix, theverge.com, category-tech-media
 host-suffix, tomsguide.com, category-tech-media
 host-suffix, zdnet.com, category-tech-media
 host-suffix, zdnet.redvideo.io, category-tech-media
-host-suffix, 9to5google.com, category-tech-media
-host-suffix, 9to5mac.com, category-tech-media
-host-suffix, 9to5terminal.com, category-tech-media
-host-suffix, 9to5toys.com, category-tech-media
-host-suffix, dronedj.com, category-tech-media
-host-suffix, electrek.co, category-tech-media
-host-suffix, spaceexplored.com, category-tech-media
 host-suffix, <?xml, category-tech-media
 host-suffix, <!DOCTYPE, category-tech-media
 host-suffix, , category-tech-media
@@ -35,5 +28,8 @@ host-suffix, , category-tech-media
 host-suffix, , category-tech-media
 host-suffix, , category-tech-media
 host-suffix, </html>, category-tech-media
+host-suffix, thetype.cloud, category-tech-media
+host-suffix, thetype.com, category-tech-media
+host-suffix, typeisbeautiful.com, category-tech-media
 host-suffix, startupschool.org, category-tech-media
 host-suffix, ycombinator.com, category-tech-media

@@ -1,16 +1,1 @@
-host-suffix, <?xml, torproject
-host-suffix, <!DOCTYPE, torproject
-host-suffix, , torproject
-host-suffix, <html>, torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, , torproject
-host-suffix, </html>, torproject
+host-suffix, torproject.org, torproject

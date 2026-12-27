@@ -1,16 +1,1 @@
-host-suffix, <?xml, electron
-host-suffix, <!DOCTYPE, electron
-host-suffix, , electron
-host-suffix, <html>, electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, , electron
-host-suffix, </html>, electron
+host-suffix, electronjs.org, electron

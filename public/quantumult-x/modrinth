@@ -1,1 +1,16 @@
-host-suffix, modrinth.com, modrinth
+host-suffix, <?xml, modrinth
+host-suffix, <!DOCTYPE, modrinth
+host-suffix, , modrinth
+host-suffix, <html>, modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, , modrinth
+host-suffix, </html>, modrinth

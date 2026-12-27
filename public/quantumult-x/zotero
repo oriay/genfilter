@@ -1,1 +1,16 @@
-host-suffix, zotero.org, zotero
+host-suffix, <?xml, zotero
+host-suffix, <!DOCTYPE, zotero
+host-suffix, , zotero
+host-suffix, <html>, zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, , zotero
+host-suffix, </html>, zotero

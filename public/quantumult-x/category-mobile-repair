@@ -1,5 +1,3 @@
-host-suffix, androidfilehost.com, category-mobile-repair
-host-suffix, unlocktool.net, category-mobile-repair
 host-suffix, <?xml, category-mobile-repair
 host-suffix, <!DOCTYPE, category-mobile-repair
 host-suffix, , category-mobile-repair
@@ -16,5 +14,3 @@ host-suffix, , category-mobile-repair
 host-suffix, , category-mobile-repair
 host-suffix, , category-mobile-repair
 host-suffix, </html>, category-mobile-repair
-host-suffix, easy-jtag.com, category-mobile-repair
-host-suffix, z3x-team.com, category-mobile-repair

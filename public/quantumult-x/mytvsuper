@@ -1,16 +1,1 @@
-host-suffix, <?xml, mytvsuper
-host-suffix, <!DOCTYPE, mytvsuper
-host-suffix, , mytvsuper
-host-suffix, <html>, mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, , mytvsuper
-host-suffix, </html>, mytvsuper
+host-suffix, mytvsuper.com, mytvsuper

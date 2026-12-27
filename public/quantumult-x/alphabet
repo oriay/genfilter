@@ -1,3 +1,13 @@
+host-suffix, abc.xyz, alphabet
+host-suffix, calicolabs.com, alphabet
+host-suffix, capitalg.com, alphabet
+host-suffix, gfiber.com, alphabet
+host-suffix, gv.com, alphabet
+host-suffix, isomorphiclabs.com, alphabet
+host-suffix, verily.com, alphabet
+host-suffix, waymo.com, alphabet
+host-suffix, webpass.net, alphabet
+host-suffix, wing.com, alphabet
 host-suffix, <?xml, alphabet
 host-suffix, <!DOCTYPE, alphabet
 host-suffix, , alphabet

@@ -48,13 +48,6 @@ host-suffix, pikpak.io, category-netdisk-!cn
 host-suffix, pikpak.me, category-netdisk-!cn
 host-suffix, pikpakdrive.com, category-netdisk-!cn
 host, o4504926511693824.ingest.sentry.io, category-netdisk-!cn
-host-suffix, 1024terabox.com, category-netdisk-!cn
-host-suffix, bestclouddrive.com, category-netdisk-!cn
-host-suffix, freeterabox.com, category-netdisk-!cn
-host-suffix, nephobox.com, category-netdisk-!cn
-host-suffix, terabox.com, category-netdisk-!cn
-host-suffix, terabox1024.com, category-netdisk-!cn
-host-suffix, teraboxcdn.com, category-netdisk-!cn
 host-suffix, <?xml, category-netdisk-!cn
 host-suffix, <!DOCTYPE, category-netdisk-!cn
 host-suffix, , category-netdisk-!cn
@@ -71,3 +64,5 @@ host-suffix, , category-netdisk-!cn
 host-suffix, , category-netdisk-!cn
 host-suffix, , category-netdisk-!cn
 host-suffix, </html>, category-netdisk-!cn
+host-suffix, userdrive.org, category-netdisk-!cn
+host-suffix, usersdrive.com, category-netdisk-!cn

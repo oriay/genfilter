@@ -1,16 +1,1 @@
-host-suffix, <?xml, adblockplus
-host-suffix, <!DOCTYPE, adblockplus
-host-suffix, , adblockplus
-host-suffix, <html>, adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, , adblockplus
-host-suffix, </html>, adblockplus
+host-suffix, adblockplus.org, adblockplus

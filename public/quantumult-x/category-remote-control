@@ -1,6 +1,3 @@
-host-suffix, anydesk.com, category-remote-control
-host-suffix, nomachine.com, category-remote-control
-host-suffix, rustdesk.com, category-remote-control
 host-suffix, <?xml, category-remote-control
 host-suffix, <!DOCTYPE, category-remote-control
 host-suffix, , category-remote-control

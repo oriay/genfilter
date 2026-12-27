@@ -15,8 +15,6 @@ DOMAIN-SUFFIX,thawte.fr
 DOMAIN-SUFFIX,quovadisglobal.com
 DOMAIN-SUFFIX,public-trust.com
 DOMAIN-SUFFIX,omniroot.com
-DOMAIN-SUFFIX,cybertrust.co.jp
-DOMAIN-SUFFIX,cybertrust.ne.jp
 DOMAIN-SUFFIX,<?xml
 DOMAIN-SUFFIX,<!DOCTYPE
 DOMAIN-SUFFIX,
@@ -49,3 +47,8 @@ DOMAIN-SUFFIX,
 DOMAIN-SUFFIX,
 DOMAIN-SUFFIX,
 DOMAIN-SUFFIX,</html>
+DOMAIN-SUFFIX,pki.symantec.com
+DOMAIN-SUFFIX,symauth.com
+DOMAIN-SUFFIX,symcb.com
+DOMAIN-SUFFIX,symcd.com
+DOMAIN-SUFFIX,ws.symantec.com

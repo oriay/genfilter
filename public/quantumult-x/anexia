@@ -1,3 +1,12 @@
+host-suffix, anexia.at, anexia
+host-suffix, anexia.com, anexia
+host-suffix, anexia-engine.com, anexia
+host-suffix, anexia-it.com, anexia
+host-suffix, fifthns.com, anexia
+host-suffix, firstns.cc, anexia
+host-suffix, fourthns.systems, anexia
+host-suffix, secondns.at, anexia
+host-suffix, thirdns.de, anexia
 host-suffix, <?xml, anexia
 host-suffix, <!DOCTYPE, anexia
 host-suffix, , anexia
