@@ -1,16 +1,1 @@
-host-suffix, <?xml, kernel
-host-suffix, <!DOCTYPE, kernel
-host-suffix, , kernel
-host-suffix, <html>, kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, , kernel
-host-suffix, </html>, kernel
+host-suffix, kernel.org, kernel

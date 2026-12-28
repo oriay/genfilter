@@ -58,4 +58,6 @@ host-suffix, labs.google.com, google-gemini
 host, aisandbox-pa.googleapis.com, google-gemini
 host-suffix, opal.google, google-gemini
 host-suffix, opal.google.com, google-gemini
+host-suffix, stitch.google.com, google-gemini
 host-suffix, stitch.withgoogle.com, google-gemini
+host, stitch.googleapis.com, google-gemini

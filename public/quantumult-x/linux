@@ -1,16 +1,1 @@
-host-suffix, <?xml, linux
-host-suffix, <!DOCTYPE, linux
-host-suffix, , linux
-host-suffix, <html>, linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, , linux
-host-suffix, </html>, linux
+host-suffix, linux.org, linux

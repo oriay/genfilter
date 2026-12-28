@@ -58,4 +58,6 @@ host-suffix, labs.google.com, google-deepmind
 host, aisandbox-pa.googleapis.com, google-deepmind
 host-suffix, opal.google, google-deepmind
 host-suffix, opal.google.com, google-deepmind
+host-suffix, stitch.google.com, google-deepmind
 host-suffix, stitch.withgoogle.com, google-deepmind
+host, stitch.googleapis.com, google-deepmind

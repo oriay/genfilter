@@ -1,16 +1,1 @@
-host-suffix, <?xml, pstorage
-host-suffix, <!DOCTYPE, pstorage
-host-suffix, , pstorage
-host-suffix, <html>, pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, , pstorage
-host-suffix, </html>, pstorage
+host-suffix, pstorage.space, pstorage
