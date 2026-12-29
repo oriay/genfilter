@@ -691,6 +691,7 @@ host, amp-api.apps.apple.com, apple
 host, api-edge.apps.apple.com, apple
 host, communities.apple.com, apple
 host, configuration.ls.apple.com, apple
+host, device-config.pcms.apple.com, apple
 host, discussionschinese.apple.com, apple
 host, fides-pol.apple.com, apple
 host, gspe12-cn-ssl.ls.apple.com, apple

@@ -1,10 +1,12 @@
 host-suffix, fansly.com, category-social-media-!cn
 host-suffix, onlyfans.com, category-social-media-!cn
 host-suffix, truthsocial.com, category-social-media-!cn
+host-suffix, alive.bar, category-social-media-!cn
 host-suffix, joinmastodon.org, category-social-media-!cn
 host-suffix, mastodon.online, category-social-media-!cn
 host-suffix, mastodon.social, category-social-media-!cn
 host-suffix, pawoo.net, category-social-media-!cn
+host-suffix, utopia.cool, category-social-media-!cn
 host-suffix, bsky.app, category-social-media-!cn
 host-suffix, bsky.network, category-social-media-!cn
 host-suffix, bsky.social, category-social-media-!cn
@@ -561,7 +563,6 @@ host-suffix, twitpic.com, category-social-media-!cn
 host-suffix, twitter.biz, category-social-media-!cn
 host-suffix, twitter.com, category-social-media-!cn
 host-suffix, twitter.jp, category-social-media-!cn
-host-suffix, twitter.map.fastly.net, category-social-media-!cn
 host-suffix, twittercommunity.com, category-social-media-!cn
 host-suffix, twitterflightschool.com, category-social-media-!cn
 host-suffix, twitterinc.com, category-social-media-!cn
@@ -573,6 +574,8 @@ host-suffix, twttr.net, category-social-media-!cn
 host-suffix, twvid.com, category-social-media-!cn
 host-suffix, vine.co, category-social-media-!cn
 host-suffix, x.com, category-social-media-!cn
+host-suffix, twitter.map.fastly.net, category-social-media-!cn
+host, ads-api.twitter.com, category-social-media-!cn
 host, o30969.ingest.us.sentry.io, category-social-media-!cn
 host-suffix, mvk.com, category-social-media-!cn
 host-suffix, vk.cc, category-social-media-!cn

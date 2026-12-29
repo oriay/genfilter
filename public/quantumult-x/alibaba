@@ -318,6 +318,8 @@ host-suffix, oss-me-east-1.aliyuncs.com, alibaba
 host-suffix, oss-us-east-1.aliyuncs.com, alibaba
 host-suffix, oss-us-west-1.aliyuncs.com, alibaba
 host-suffix, registry.aliyuncs.com, alibaba
+host-suffix, cn-beijing.maas.aliyuncs.com, alibaba
+host-suffix, dashscope.aliyuncs.com, alibaba
 host-suffix, acjs.aliyun.com, alibaba
 host-suffix, adash-emas.cn-hangzhou.aliyuncs.com, alibaba
 host-suffix, adash.man.aliyuncs.com, alibaba

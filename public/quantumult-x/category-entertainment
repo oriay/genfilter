@@ -480,6 +480,7 @@ host-suffix, insights-collector.gog.com, category-entertainment
 host-suffix, genshinimpact.com, category-entertainment
 host-suffix, honkaiimpact3.com, category-entertainment
 host-suffix, honkaistarrail.com, category-entertainment
+host-suffix, starrails.com, category-entertainment
 host-suffix, hoyo.link, category-entertainment
 host-suffix, hoyolab.com, category-entertainment
 host-suffix, hoyoverse.com, category-entertainment
@@ -1877,6 +1878,8 @@ host, adstudio-assets.scdn.co, category-entertainment
 host, bloodhound.spotify.com, category-entertainment
 host-suffix, subscene.com, category-entertainment
 host, i.jeded.com, category-entertainment
+host-suffix, suno.ai, category-entertainment
+host-suffix, suno.com, category-entertainment
 host-suffix, tidal.com, category-entertainment
 host-suffix, tidalhifi.com, category-entertainment
 host-suffix, wimpmusic.com, category-entertainment
@@ -1919,6 +1922,10 @@ host, roovza-launches.appsflyersdk.com, category-entertainment
 host, roovza.inapps.appsflyersdk.com, category-entertainment
 host, roovza.launches.appsflyersdk.com, category-entertainment
 host, roovza.skadsdk.appsflyersdk.com, category-entertainment
+host-suffix, ads-api.tiktok.com, category-entertainment
+host-suffix, ads-sg.tiktok.com, category-entertainment
+host-suffix, ads.tiktok.com, category-entertainment
+host-suffix, analytics-sg.tiktok.com, category-entertainment
 host-suffix, analytics.tiktok.com, category-entertainment
 host-suffix, themoviedb.org, category-entertainment
 host-suffix, tmdb.org, category-entertainment

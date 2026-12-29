@@ -37,4 +37,8 @@ host, roovza-launches.appsflyersdk.com, tiktok
 host, roovza.inapps.appsflyersdk.com, tiktok
 host, roovza.launches.appsflyersdk.com, tiktok
 host, roovza.skadsdk.appsflyersdk.com, tiktok
+host-suffix, ads-api.tiktok.com, tiktok
+host-suffix, ads-sg.tiktok.com, tiktok
+host-suffix, ads.tiktok.com, tiktok
+host-suffix, analytics-sg.tiktok.com, tiktok
 host-suffix, analytics.tiktok.com, tiktok

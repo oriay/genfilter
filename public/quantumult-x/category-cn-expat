@@ -358,6 +358,8 @@ host-suffix, oss-me-east-1.aliyuncs.com, category-cn-expat
 host-suffix, oss-us-east-1.aliyuncs.com, category-cn-expat
 host-suffix, oss-us-west-1.aliyuncs.com, category-cn-expat
 host-suffix, registry.aliyuncs.com, category-cn-expat
+host-suffix, cn-beijing.maas.aliyuncs.com, category-cn-expat
+host-suffix, dashscope.aliyuncs.com, category-cn-expat
 host-suffix, acjs.aliyun.com, category-cn-expat
 host-suffix, adash-emas.cn-hangzhou.aliyuncs.com, category-cn-expat
 host-suffix, adash.man.aliyuncs.com, category-cn-expat
@@ -897,7 +899,9 @@ host-suffix, vlabstatic.com, category-cn-expat
 host-suffix, vlabvod.com, category-cn-expat
 host-suffix, capcut.cn, category-cn-expat
 host-suffix, capcut.com, category-cn-expat
+host-suffix, capcutapi.com, category-cn-expat
 host-suffix, capcutcdn-us.com, category-cn-expat
+host-suffix, capcutstatic.com, category-cn-expat
 host-suffix, toutiao.com, category-cn-expat
 host-suffix, toutiaoapi.com, category-cn-expat
 host-suffix, toutiaocdn.com, category-cn-expat
@@ -1019,6 +1023,7 @@ host-suffix, building.fun, category-cn-expat
 host-suffix, instreet.com, category-cn-expat
 host-suffix, doubao-dev.com, category-cn-expat
 host-suffix, doubao.com, category-cn-expat
+host-suffix, doubao.link, category-cn-expat
 host-suffix, doubaoapps.com, category-cn-expat
 host-suffix, doubaocdn.com, category-cn-expat
 host-suffix, hi-butterfly.cn, category-cn-expat
@@ -1287,6 +1292,10 @@ host, roovza-launches.appsflyersdk.com, category-cn-expat
 host, roovza.inapps.appsflyersdk.com, category-cn-expat
 host, roovza.launches.appsflyersdk.com, category-cn-expat
 host, roovza.skadsdk.appsflyersdk.com, category-cn-expat
+host-suffix, ads-api.tiktok.com, category-cn-expat
+host-suffix, ads-sg.tiktok.com, category-cn-expat
+host-suffix, ads.tiktok.com, category-cn-expat
+host-suffix, analytics-sg.tiktok.com, category-cn-expat
 host-suffix, analytics.tiktok.com, category-cn-expat
 host-suffix, doudou.com, category-cn-expat
 host-suffix, marscode.cn, category-cn-expat
@@ -3046,6 +3055,7 @@ host-suffix, tencentcloud-aiot.com, category-cn-expat
 host-suffix, tencentcloudapi.com, category-cn-expat
 host-suffix, tencentcloudclub.com, category-cn-expat
 host-suffix, tencentcloudcr.com, category-cn-expat
+host-suffix, tencentcloudmaas.com, category-cn-expat
 host-suffix, tencentcloudmarket.com, category-cn-expat
 host-suffix, tencentcloudns.com, category-cn-expat
 host-suffix, tencentcloudsec.com, category-cn-expat
@@ -3064,6 +3074,7 @@ host-suffix, tencenteiam.com, category-cn-expat
 host-suffix, tencentelasticsearch.com, category-cn-expat
 host-suffix, tencentid.com, category-cn-expat
 host-suffix, tencentidentity.com, category-cn-expat
+host-suffix, tencentmaas.com, category-cn-expat
 host-suffix, tencentproxy.com, category-cn-expat
 host-suffix, tencentrio.com, category-cn-expat
 host-suffix, tencenttid.com, category-cn-expat

@@ -79,6 +79,8 @@ host-suffix, oss-me-east-1.aliyuncs.com, aliyun
 host-suffix, oss-us-east-1.aliyuncs.com, aliyun
 host-suffix, oss-us-west-1.aliyuncs.com, aliyun
 host-suffix, registry.aliyuncs.com, aliyun
+host-suffix, cn-beijing.maas.aliyuncs.com, aliyun
+host-suffix, dashscope.aliyuncs.com, aliyun
 host-suffix, acjs.aliyun.com, aliyun
 host-suffix, adash-emas.cn-hangzhou.aliyuncs.com, aliyun
 host-suffix, adash.man.aliyuncs.com, aliyun

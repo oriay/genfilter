@@ -29,6 +29,7 @@ host, appsgenaiserver-pa.clients.google.com, google-gemini
 host, appsgenaiserver-pa.clients6.google.com, google-gemini
 host, appsgenaiserver-pa.googleapis.com, google-gemini
 host-suffix, g.ai, google-gemini
+host-suffix, google.ai, google-gemini
 host, cloudaicompanion.googleapis.com, google-gemini
 host, cloudcode-pa.googleapis.com, google-gemini
 host, daily-cloudcode-pa.googleapis.com, google-gemini

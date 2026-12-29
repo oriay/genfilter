@@ -225,6 +225,7 @@ host-suffix, zmn.cn, cn
 host-suffix, yaduo.com, cn
 host-suffix, zhuge.com, cn
 host-suffix, ziniao.com, cn
+host-suffix, zjxingyun.xin, cn
 host-suffix, 178linux.com, cn
 host-suffix, 52pojie.cn, cn
 host-suffix, antpedia.com, cn
@@ -323,6 +324,7 @@ host-suffix, mil.cn, cn
 host-suffix, 96225.com, cn
 host-suffix, acftu.org, cn
 host-suffix, bigdatacq.com, cn
+host-suffix, cddyjy.com, cn
 host-suffix, cgigc.com.cn, cn
 host-suffix, chinacdc.cn, cn
 host-suffix, cma.cn, cn
@@ -465,6 +467,7 @@ host-suffix, zhipin.com, cn
 host-suffix, caoliao.net, cn
 host-suffix, clewm.net, cn
 host-suffix, cli.im, cn
+host-suffix, cgsan.com, cn
 host-suffix, choiceform.com, cn
 host-suffix, chuimg.com, cn
 host-suffix, xiachufang.com, cn
@@ -1254,6 +1257,7 @@ host-suffix, kantianqi.net, cn
 host-suffix, kanzhun.com, cn
 host-suffix, kaopu001.com, cn
 host-suffix, kcttpa.com, cn
+host-suffix, kdgalaxy.com, cn
 host-suffix, kejet.net, cn
 host-suffix, keyoo.com, cn
 host-suffix, kimiss.com, cn
@@ -1701,6 +1705,7 @@ host-suffix, yingjia360.com, cn
 host-suffix, yinhang123.net, cn
 host-suffix, yinyuetai.com, cn
 host-suffix, yinzhaowang.com, cn
+host-suffix, yiqiaigc.com, cn
 host-suffix, yiqifa.com, cn
 host-suffix, yiqifa.org, cn
 host-suffix, yitaifang.com, cn
@@ -2148,6 +2153,17 @@ host-suffix, 51zmt.top, cn
 host-suffix, 6.cn, cn
 host-suffix, 6rooms.com, cn
 host-suffix, xiu123.cn, cn
+host-suffix, allsaints.group, cn
+host-suffix, allsaints.site, cn
+host-suffix, allsaints.tv, cn
+host-suffix, allsaintsapp.cn, cn
+host-suffix, allsaintsm.com, cn
+host-suffix, allsaintsmusic.com, cn
+host-suffix, asofme.cn, cn
+host-suffix, asofme.com, cn
+host-suffix, asofone.cn, cn
+host-suffix, asofone.com, cn
+host-suffix, asofone.xyz, cn
 host-suffix, anitabi.cn, cn
 host-suffix, b612kaji.com, cn
 host-suffix, kajicam.com, cn
@@ -5707,6 +5723,7 @@ host-suffix, tapnow.top, cn
 host-suffix, qianwen.aliyun.com, cn
 host-suffix, qianwen.com, cn
 host-suffix, qianwenai.com, cn
+host-suffix, qianwenaiapi.com, cn
 host-suffix, tongyi.aliyun.com, cn
 host-suffix, tongyi.com, cn
 host-suffix, antafu.com, cn
@@ -5715,7 +5732,10 @@ host-suffix, aorizon.cn, cn
 host-suffix, happyhorse.cn, cn
 host-suffix, happyshrimp.cn, cn
 host-suffix, sleeplesshorizon.cn, cn
+host-suffix, modelscope.cn, cn
+host-suffix, chat.baidu.com, cn
 host-suffix, wenxin.baidu.com, cn
+host-suffix, yiyan.baidu.com, cn
 host-suffix, dumate.cn, cn
 host-suffix, appmiaoda.com, cn
 host-suffix, miaoda.cn, cn
@@ -5731,6 +5751,7 @@ host-suffix, kimi.com, cn
 host-suffix, moonshot.cn, cn
 host-suffix, xinghuo.xfyun.cn, cn
 host-suffix, hailuoai.com, cn
+host-suffix, minimax.cn, cn
 host-suffix, minimaxi.com, cn
 host-suffix, xingyeai.com, cn
 host-suffix, chatterfly.cn, cn
@@ -5784,6 +5805,7 @@ host-suffix, stepfun.com, cn
 host-suffix, hivoice.cn, cn
 host-suffix, unisound.com, cn
 host-suffix, yunzhisheng.cn, cn
+host-suffix, siliconflow.cn, cn
 host-suffix, askdiandian.com, cn
 host-suffix, diandianlife.top, cn
 host-suffix, deepseek.com, cn
@@ -5810,6 +5832,7 @@ host-suffix, building.fun, cn
 host-suffix, instreet.com, cn
 host-suffix, doubao-dev.com, cn
 host-suffix, doubao.com, cn
+host-suffix, doubao.link, cn
 host-suffix, doubaoapps.com, cn
 host-suffix, doubaocdn.com, cn
 host-suffix, hi-butterfly.cn, cn
@@ -6578,6 +6601,8 @@ host-suffix, oss-me-east-1.aliyuncs.com, cn
 host-suffix, oss-us-east-1.aliyuncs.com, cn
 host-suffix, oss-us-west-1.aliyuncs.com, cn
 host-suffix, registry.aliyuncs.com, cn
+host-suffix, cn-beijing.maas.aliyuncs.com, cn
+host-suffix, dashscope.aliyuncs.com, cn
 host-suffix, acjs.aliyun.com, cn
 host-suffix, adash-emas.cn-hangzhou.aliyuncs.com, cn
 host-suffix, adash.man.aliyuncs.com, cn
@@ -6772,6 +6797,7 @@ host-suffix, sanxingelectric.com, cn
 host-suffix, shinflow.com, cn
 host-suffix, baidu, cn
 host-suffix, 91.com, cn
+host-suffix, aipage.cn, cn
 host-suffix, aipage.com, cn
 host-suffix, antpcdn.com, cn
 host-suffix, apollo.auto, cn
@@ -6787,6 +6813,7 @@ host-suffix, baidubcr.com, cn
 host-suffix, baiducontent.com, cn
 host-suffix, baidupcs.com, cn
 host-suffix, baidustatic.com, cn
+host-suffix, baiduyijian.com, cn
 host-suffix, baiduyuncdn.cn, cn
 host-suffix, baiduyuncdn.com, cn
 host-suffix, baiduyuncdn.net, cn
@@ -6796,6 +6823,7 @@ host-suffix, bce-cdn.cn, cn
 host-suffix, bce-cdn.com, cn
 host-suffix, bce-cdn.net, cn
 host-suffix, bcebos.com, cn
+host-suffix, bcehost.com, cn
 host-suffix, bcelive.com, cn
 host-suffix, bdcloudapi.com, cn
 host-suffix, bdimg.com, cn
@@ -6808,6 +6836,7 @@ host-suffix, bdydns.cn, cn
 host-suffix, bdydns.com, cn
 host-suffix, bdydns.net, cn
 host-suffix, chuanke.com, cn
+host-suffix, cysuo.com, cn
 host-suffix, dlnel.com, cn
 host-suffix, dlnel.org, cn
 host-suffix, duapp.com, cn
@@ -7186,7 +7215,9 @@ host-suffix, vlabstatic.com, cn
 host-suffix, vlabvod.com, cn
 host-suffix, capcut.cn, cn
 host-suffix, capcut.com, cn
+host-suffix, capcutapi.com, cn
 host-suffix, capcutcdn-us.com, cn
+host-suffix, capcutstatic.com, cn
 host-suffix, toutiao.com, cn
 host-suffix, toutiaoapi.com, cn
 host-suffix, toutiaocdn.com, cn
@@ -7308,6 +7339,7 @@ host-suffix, building.fun, cn
 host-suffix, instreet.com, cn
 host-suffix, doubao-dev.com, cn
 host-suffix, doubao.com, cn
+host-suffix, doubao.link, cn
 host-suffix, doubaoapps.com, cn
 host-suffix, doubaocdn.com, cn
 host-suffix, hi-butterfly.cn, cn
@@ -7576,6 +7608,10 @@ host, roovza-launches.appsflyersdk.com, cn
 host, roovza.inapps.appsflyersdk.com, cn
 host, roovza.launches.appsflyersdk.com, cn
 host, roovza.skadsdk.appsflyersdk.com, cn
+host-suffix, ads-api.tiktok.com, cn
+host-suffix, ads-sg.tiktok.com, cn
+host-suffix, ads.tiktok.com, cn
+host-suffix, analytics-sg.tiktok.com, cn
 host-suffix, analytics.tiktok.com, cn
 host-suffix, doudou.com, cn
 host-suffix, marscode.cn, cn
@@ -9031,6 +9067,7 @@ host-suffix, tencentcloud-aiot.com, cn
 host-suffix, tencentcloudapi.com, cn
 host-suffix, tencentcloudclub.com, cn
 host-suffix, tencentcloudcr.com, cn
+host-suffix, tencentcloudmaas.com, cn
 host-suffix, tencentcloudmarket.com, cn
 host-suffix, tencentcloudns.com, cn
 host-suffix, tencentcloudsec.com, cn
@@ -9049,6 +9086,7 @@ host-suffix, tencenteiam.com, cn
 host-suffix, tencentelasticsearch.com, cn
 host-suffix, tencentid.com, cn
 host-suffix, tencentidentity.com, cn
+host-suffix, tencentmaas.com, cn
 host-suffix, tencentproxy.com, cn
 host-suffix, tencentrio.com, cn
 host-suffix, tencenttid.com, cn

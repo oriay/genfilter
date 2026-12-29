@@ -803,6 +803,7 @@ host, appsgenaiserver-pa.clients.google.com, alphabet
 host, appsgenaiserver-pa.clients6.google.com, alphabet
 host, appsgenaiserver-pa.googleapis.com, alphabet
 host-suffix, g.ai, alphabet
+host-suffix, google.ai, alphabet
 host, cloudaicompanion.googleapis.com, alphabet
 host, cloudcode-pa.googleapis.com, alphabet
 host, daily-cloudcode-pa.googleapis.com, alphabet

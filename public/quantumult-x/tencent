@@ -291,6 +291,7 @@ host-suffix, tencentcloud-aiot.com, tencent
 host-suffix, tencentcloudapi.com, tencent
 host-suffix, tencentcloudclub.com, tencent
 host-suffix, tencentcloudcr.com, tencent
+host-suffix, tencentcloudmaas.com, tencent
 host-suffix, tencentcloudmarket.com, tencent
 host-suffix, tencentcloudns.com, tencent
 host-suffix, tencentcloudsec.com, tencent
@@ -309,6 +310,7 @@ host-suffix, tencenteiam.com, tencent
 host-suffix, tencentelasticsearch.com, tencent
 host-suffix, tencentid.com, tencent
 host-suffix, tencentidentity.com, tencent
+host-suffix, tencentmaas.com, tencent
 host-suffix, tencentproxy.com, tencent
 host-suffix, tencentrio.com, tencent
 host-suffix, tencenttid.com, tencent

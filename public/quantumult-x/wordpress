@@ -8,3 +8,5 @@ host-suffix, wordpress.tv, wordpress
 host-suffix, wp-themes.com, wordpress
 host-suffix, wp.com, wordpress
 host-suffix, wpvip.com, wordpress
+host, stats.wordpress.com, wordpress
+host, stats.wp.com, wordpress

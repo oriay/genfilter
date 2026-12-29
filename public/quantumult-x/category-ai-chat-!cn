@@ -21,8 +21,6 @@ host-suffix, kling.ai, category-ai-chat-!cn
 host-suffix, lovable.app, category-ai-chat-!cn
 host-suffix, lovable.dev, category-ai-chat-!cn
 host-suffix, lovableproject.com, category-ai-chat-!cn
-host-suffix, suno.ai, category-ai-chat-!cn
-host-suffix, suno.com, category-ai-chat-!cn
 host-suffix, v0.app, category-ai-chat-!cn
 host-suffix, v0.dev, category-ai-chat-!cn
 host-suffix, agentclientprotocol.com, category-ai-chat-!cn
@@ -154,6 +152,7 @@ host, appsgenaiserver-pa.clients.google.com, category-ai-chat-!cn
 host, appsgenaiserver-pa.clients6.google.com, category-ai-chat-!cn
 host, appsgenaiserver-pa.googleapis.com, category-ai-chat-!cn
 host-suffix, g.ai, category-ai-chat-!cn
+host-suffix, google.ai, category-ai-chat-!cn
 host, cloudaicompanion.googleapis.com, category-ai-chat-!cn
 host, cloudcode-pa.googleapis.com, category-ai-chat-!cn
 host, daily-cloudcode-pa.googleapis.com, category-ai-chat-!cn
@@ -241,6 +240,8 @@ host, ppl-ai-file-upload.s3.amazonaws.com, category-ai-chat-!cn
 host, pplx-res.cloudinary.com, category-ai-chat-!cn
 host-suffix, poe.com, category-ai-chat-!cn
 host-suffix, poecdn.net, category-ai-chat-!cn
+host-suffix, suno.ai, category-ai-chat-!cn
+host-suffix, suno.com, category-ai-chat-!cn
 host-suffix, codeium.com, category-ai-chat-!cn
 host-suffix, codeiumdata.com, category-ai-chat-!cn
 host-suffix, windsurf.build, category-ai-chat-!cn

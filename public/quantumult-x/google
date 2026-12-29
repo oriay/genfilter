@@ -793,6 +793,7 @@ host, appsgenaiserver-pa.clients.google.com, google
 host, appsgenaiserver-pa.clients6.google.com, google
 host, appsgenaiserver-pa.googleapis.com, google
 host-suffix, g.ai, google
+host-suffix, google.ai, google
 host, cloudaicompanion.googleapis.com, google
 host, cloudcode-pa.googleapis.com, google
 host, daily-cloudcode-pa.googleapis.com, google

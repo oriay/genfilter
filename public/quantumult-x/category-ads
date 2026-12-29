@@ -47,7 +47,6 @@ host-suffix, realsrv.com, category-ads
 host-suffix, s4yxaqyq95.com, category-ads
 host-suffix, shhs-ydd8x2.yjrmss.cn, category-ads
 host-suffix, ssp.api.tappx.com, category-ads
-host-suffix, static.hotjar.com, category-ads
 host-suffix, static.javhd.com, category-ads
 host-suffix, tm-banners.gamingadult.com, category-ads
 host-suffix, trafficfactory.biz, category-ads
@@ -61,7 +60,6 @@ host-suffix, click.ali213.net, category-ads
 host-suffix, pbmp.ali213.net, category-ads
 host-suffix, applovin.com, category-ads
 host-suffix, applvn.com, category-ads
-host-suffix, appsflyersdk.com, category-ads
 host-suffix, mlog.hiido.com, category-ads
 host-suffix, ylog.hiido.com, category-ads
 host-suffix, ad.hpplay.cn, category-ads
@@ -695,6 +693,8 @@ host-suffix, oss-me-east-1.aliyuncs.com, category-ads
 host-suffix, oss-us-east-1.aliyuncs.com, category-ads
 host-suffix, oss-us-west-1.aliyuncs.com, category-ads
 host-suffix, registry.aliyuncs.com, category-ads
+host-suffix, cn-beijing.maas.aliyuncs.com, category-ads
+host-suffix, dashscope.aliyuncs.com, category-ads
 host-suffix, acjs.aliyun.com, category-ads
 host-suffix, adash-emas.cn-hangzhou.aliyuncs.com, category-ads
 host-suffix, adash.man.aliyuncs.com, category-ads
@@ -1809,6 +1809,7 @@ host, amp-api.apps.apple.com, category-ads
 host, api-edge.apps.apple.com, category-ads
 host, communities.apple.com, category-ads
 host, configuration.ls.apple.com, category-ads
+host, device-config.pcms.apple.com, category-ads
 host, discussionschinese.apple.com, category-ads
 host, fides-pol.apple.com, category-ads
 host, gspe12-cn-ssl.ls.apple.com, category-ads
@@ -2833,6 +2834,7 @@ host-suffix, avito.tech, category-ads
 host, stats.avito.ru, category-ads
 host-suffix, baidu, category-ads
 host-suffix, 91.com, category-ads
+host-suffix, aipage.cn, category-ads
 host-suffix, aipage.com, category-ads
 host-suffix, antpcdn.com, category-ads
 host-suffix, apollo.auto, category-ads
@@ -2848,6 +2850,7 @@ host-suffix, baidubcr.com, category-ads
 host-suffix, baiducontent.com, category-ads
 host-suffix, baidupcs.com, category-ads
 host-suffix, baidustatic.com, category-ads
+host-suffix, baiduyijian.com, category-ads
 host-suffix, baiduyuncdn.cn, category-ads
 host-suffix, baiduyuncdn.com, category-ads
 host-suffix, baiduyuncdn.net, category-ads
@@ -2857,6 +2860,7 @@ host-suffix, bce-cdn.cn, category-ads
 host-suffix, bce-cdn.com, category-ads
 host-suffix, bce-cdn.net, category-ads
 host-suffix, bcebos.com, category-ads
+host-suffix, bcehost.com, category-ads
 host-suffix, bcelive.com, category-ads
 host-suffix, bdcloudapi.com, category-ads
 host-suffix, bdimg.com, category-ads
@@ -2869,6 +2873,7 @@ host-suffix, bdydns.cn, category-ads
 host-suffix, bdydns.com, category-ads
 host-suffix, bdydns.net, category-ads
 host-suffix, chuanke.com, category-ads
+host-suffix, cysuo.com, category-ads
 host-suffix, dlnel.com, category-ads
 host-suffix, dlnel.org, category-ads
 host-suffix, duapp.com, category-ads
@@ -3237,7 +3242,9 @@ host-suffix, vlabstatic.com, category-ads
 host-suffix, vlabvod.com, category-ads
 host-suffix, capcut.cn, category-ads
 host-suffix, capcut.com, category-ads
+host-suffix, capcutapi.com, category-ads
 host-suffix, capcutcdn-us.com, category-ads
+host-suffix, capcutstatic.com, category-ads
 host-suffix, toutiao.com, category-ads
 host-suffix, toutiaoapi.com, category-ads
 host-suffix, toutiaocdn.com, category-ads
@@ -3359,6 +3366,7 @@ host-suffix, building.fun, category-ads
 host-suffix, instreet.com, category-ads
 host-suffix, doubao-dev.com, category-ads
 host-suffix, doubao.com, category-ads
+host-suffix, doubao.link, category-ads
 host-suffix, doubaoapps.com, category-ads
 host-suffix, doubaocdn.com, category-ads
 host-suffix, hi-butterfly.cn, category-ads
@@ -3627,6 +3635,10 @@ host, roovza-launches.appsflyersdk.com, category-ads
 host, roovza.inapps.appsflyersdk.com, category-ads
 host, roovza.launches.appsflyersdk.com, category-ads
 host, roovza.skadsdk.appsflyersdk.com, category-ads
+host-suffix, ads-api.tiktok.com, category-ads
+host-suffix, ads-sg.tiktok.com, category-ads
+host-suffix, ads.tiktok.com, category-ads
+host-suffix, analytics-sg.tiktok.com, category-ads
 host-suffix, analytics.tiktok.com, category-ads
 host-suffix, doudou.com, category-ads
 host-suffix, marscode.cn, category-ads
@@ -5228,6 +5240,7 @@ host, appsgenaiserver-pa.clients.google.com, category-ads
 host, appsgenaiserver-pa.clients6.google.com, category-ads
 host, appsgenaiserver-pa.googleapis.com, category-ads
 host-suffix, g.ai, category-ads
+host-suffix, google.ai, category-ads
 host, cloudaicompanion.googleapis.com, category-ads
 host, cloudcode-pa.googleapis.com, category-ads
 host, daily-cloudcode-pa.googleapis.com, category-ads
@@ -7438,6 +7451,7 @@ host-suffix, vsallin.net, category-ads
 host-suffix, wbd.ms, category-ads
 host-suffix, what-fan.net, category-ads
 host-suffix, windows-int.net, category-ads
+host-suffix, windows-ppe.net, category-ads
 host-suffix, windows.com, category-ads
 host-suffix, windows.net, category-ads
 host-suffix, windows.nl, category-ads
@@ -7555,6 +7569,7 @@ host-suffix, azurecosmosdb.info, category-ads
 host-suffix, azurecosmosdb.net, category-ads
 host-suffix, azurecr-test.cn, category-ads
 host-suffix, azurecr.cn, category-ads
+host-suffix, azurecr.io, category-ads
 host-suffix, azuredatabricks.net, category-ads
 host-suffix, azuredevopslaunch.com, category-ads
 host-suffix, azuredigitaltwin.com, category-ads
@@ -7597,7 +7612,7 @@ host-suffix, cosmosdb.net, category-ads
 host-suffix, devopsms.com, category-ads
 host-suffix, gotcosmos.com, category-ads
 host-suffix, hdinsightservices.cn, category-ads
-host-suffix, in.applicationinsights.azure.com, category-ads
+host-suffix, int-azure-api.net, category-ads
 host-suffix, management-azure-devices-int.net, category-ads
 host-suffix, management-azure-devices-provisioning.cn, category-ads
 host-suffix, management-azure-devices.cn, category-ads
@@ -7652,8 +7667,6 @@ host-suffix, azchcdnr.com, category-ads
 host-suffix, azchcdns.com, category-ads
 host, azure.microsoft.com, category-ads
 host, azuremarketplace.microsoft.com, category-ads
-host, dc.applicationinsights.azure.com, category-ads
-host, live.applicationinsights.azure.com, category-ads
 host-suffix, azure-dns.cn, category-ads
 host-suffix, azure-dns.com, category-ads
 host-suffix, azure-dns.info, category-ads
@@ -7669,6 +7682,7 @@ host-suffix, azure-dns-7.cn, category-ads
 host-suffix, azure-dns-8.cn, category-ads
 host-suffix, azure-dns-9.cn, category-ads
 host-suffix, azure-dns-10.cn, category-ads
+host-suffix, applicationinsights.azure.com, category-ads
 host-suffix, bing, category-ads
 host-suffix, bing.com, category-ads
 host-suffix, bing.com.cn, category-ads
@@ -7744,26 +7758,6 @@ host, github-production-repository-file-5c1aeb.s3.amazonaws.com, category-ads
 host, github-production-repository-image-32fea6.s3.amazonaws.com, category-ads
 host, github-production-upload-manifest-file-7fdce7.s3.amazonaws.com, category-ads
 host, github-production-user-asset-6210df.s3.amazonaws.com, category-ads
-host, productionresultssa0.blob.core.windows.net, category-ads
-host, productionresultssa1.blob.core.windows.net, category-ads
-host, productionresultssa2.blob.core.windows.net, category-ads
-host, productionresultssa3.blob.core.windows.net, category-ads
-host, productionresultssa4.blob.core.windows.net, category-ads
-host, productionresultssa5.blob.core.windows.net, category-ads
-host, productionresultssa6.blob.core.windows.net, category-ads
-host, productionresultssa7.blob.core.windows.net, category-ads
-host, productionresultssa8.blob.core.windows.net, category-ads
-host, productionresultssa9.blob.core.windows.net, category-ads
-host, productionresultssa10.blob.core.windows.net, category-ads
-host, productionresultssa11.blob.core.windows.net, category-ads
-host, productionresultssa12.blob.core.windows.net, category-ads
-host, productionresultssa13.blob.core.windows.net, category-ads
-host, productionresultssa14.blob.core.windows.net, category-ads
-host, productionresultssa15.blob.core.windows.net, category-ads
-host, productionresultssa16.blob.core.windows.net, category-ads
-host, productionresultssa17.blob.core.windows.net, category-ads
-host, productionresultssa18.blob.core.windows.net, category-ads
-host, productionresultssa19.blob.core.windows.net, category-ads
 host-suffix, cafe.github.com, category-ads
 host-suffix, collector.github.com, category-ads
 host-suffix, githubcopilot.com, category-ads
@@ -7939,6 +7933,7 @@ host-suffix, mojang.com, category-ads
 host-suffix, genshinimpact.com, category-ads
 host-suffix, honkaiimpact3.com, category-ads
 host-suffix, honkaistarrail.com, category-ads
+host-suffix, starrails.com, category-ads
 host-suffix, hoyo.link, category-ads
 host-suffix, hoyolab.com, category-ads
 host-suffix, hoyoverse.com, category-ads
@@ -8995,6 +8990,7 @@ host-suffix, tencentcloud-aiot.com, category-ads
 host-suffix, tencentcloudapi.com, category-ads
 host-suffix, tencentcloudclub.com, category-ads
 host-suffix, tencentcloudcr.com, category-ads
+host-suffix, tencentcloudmaas.com, category-ads
 host-suffix, tencentcloudmarket.com, category-ads
 host-suffix, tencentcloudns.com, category-ads
 host-suffix, tencentcloudsec.com, category-ads
@@ -9013,6 +9009,7 @@ host-suffix, tencenteiam.com, category-ads
 host-suffix, tencentelasticsearch.com, category-ads
 host-suffix, tencentid.com, category-ads
 host-suffix, tencentidentity.com, category-ads
+host-suffix, tencentmaas.com, category-ads
 host-suffix, tencentproxy.com, category-ads
 host-suffix, tencentrio.com, category-ads
 host-suffix, tencenttid.com, category-ads
@@ -9426,7 +9423,6 @@ host-suffix, twitpic.com, category-ads
 host-suffix, twitter.biz, category-ads
 host-suffix, twitter.com, category-ads
 host-suffix, twitter.jp, category-ads
-host-suffix, twitter.map.fastly.net, category-ads
 host-suffix, twittercommunity.com, category-ads
 host-suffix, twitterflightschool.com, category-ads
 host-suffix, twitterinc.com, category-ads
@@ -9438,6 +9434,8 @@ host-suffix, twttr.net, category-ads
 host-suffix, twvid.com, category-ads
 host-suffix, vine.co, category-ads
 host-suffix, x.com, category-ads
+host-suffix, twitter.map.fastly.net, category-ads
+host, ads-api.twitter.com, category-ads
 host, o30969.ingest.us.sentry.io, category-ads
 host-suffix, unity.com, category-ads
 host-suffix, unity3d.com, category-ads

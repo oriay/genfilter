@@ -29,6 +29,7 @@ host, appsgenaiserver-pa.clients.google.com, google-deepmind
 host, appsgenaiserver-pa.clients6.google.com, google-deepmind
 host, appsgenaiserver-pa.googleapis.com, google-deepmind
 host-suffix, g.ai, google-deepmind
+host-suffix, google.ai, google-deepmind
 host, cloudaicompanion.googleapis.com, google-deepmind
 host, cloudcode-pa.googleapis.com, google-deepmind
 host, daily-cloudcode-pa.googleapis.com, google-deepmind

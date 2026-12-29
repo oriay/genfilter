@@ -7,6 +7,7 @@ DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
 DOMAIN-SUFFIX,antafu.com
@@ -15,7 +16,10 @@ DOMAIN-SUFFIX,aorizon.cn
 DOMAIN-SUFFIX,happyhorse.cn
 DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
+DOMAIN-SUFFIX,modelscope.cn
+DOMAIN-SUFFIX,chat.baidu.com
 DOMAIN-SUFFIX,wenxin.baidu.com
+DOMAIN-SUFFIX,yiyan.baidu.com
 DOMAIN-SUFFIX,dumate.cn
 DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,miaoda.cn
@@ -31,6 +35,7 @@ DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,moonshot.cn
 DOMAIN-SUFFIX,xinghuo.xfyun.cn
 DOMAIN-SUFFIX,hailuoai.com
+DOMAIN-SUFFIX,minimax.cn
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,xingyeai.com
 DOMAIN-SUFFIX,chatterfly.cn
@@ -84,6 +89,7 @@ DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,yunzhisheng.cn
+DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,diandianlife.top
 DOMAIN-SUFFIX,deepseek.com
@@ -110,6 +116,7 @@ DOMAIN-SUFFIX,building.fun
 DOMAIN-SUFFIX,instreet.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,hi-butterfly.cn

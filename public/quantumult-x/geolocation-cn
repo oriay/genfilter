@@ -177,6 +177,7 @@ host-suffix, zmn.cn, geolocation-cn
 host-suffix, yaduo.com, geolocation-cn
 host-suffix, zhuge.com, geolocation-cn
 host-suffix, ziniao.com, geolocation-cn
+host-suffix, zjxingyun.xin, geolocation-cn
 host-suffix, 178linux.com, geolocation-cn
 host-suffix, 52pojie.cn, geolocation-cn
 host-suffix, antpedia.com, geolocation-cn
@@ -275,6 +276,7 @@ host-suffix, mil.cn, geolocation-cn
 host-suffix, 96225.com, geolocation-cn
 host-suffix, acftu.org, geolocation-cn
 host-suffix, bigdatacq.com, geolocation-cn
+host-suffix, cddyjy.com, geolocation-cn
 host-suffix, cgigc.com.cn, geolocation-cn
 host-suffix, chinacdc.cn, geolocation-cn
 host-suffix, cma.cn, geolocation-cn
@@ -417,6 +419,7 @@ host-suffix, zhipin.com, geolocation-cn
 host-suffix, caoliao.net, geolocation-cn
 host-suffix, clewm.net, geolocation-cn
 host-suffix, cli.im, geolocation-cn
+host-suffix, cgsan.com, geolocation-cn
 host-suffix, choiceform.com, geolocation-cn
 host-suffix, chuimg.com, geolocation-cn
 host-suffix, xiachufang.com, geolocation-cn
@@ -1206,6 +1209,7 @@ host-suffix, kantianqi.net, geolocation-cn
 host-suffix, kanzhun.com, geolocation-cn
 host-suffix, kaopu001.com, geolocation-cn
 host-suffix, kcttpa.com, geolocation-cn
+host-suffix, kdgalaxy.com, geolocation-cn
 host-suffix, kejet.net, geolocation-cn
 host-suffix, keyoo.com, geolocation-cn
 host-suffix, kimiss.com, geolocation-cn
@@ -1653,6 +1657,7 @@ host-suffix, yingjia360.com, geolocation-cn
 host-suffix, yinhang123.net, geolocation-cn
 host-suffix, yinyuetai.com, geolocation-cn
 host-suffix, yinzhaowang.com, geolocation-cn
+host-suffix, yiqiaigc.com, geolocation-cn
 host-suffix, yiqifa.com, geolocation-cn
 host-suffix, yiqifa.org, geolocation-cn
 host-suffix, yitaifang.com, geolocation-cn
@@ -2100,6 +2105,17 @@ host-suffix, 51zmt.top, geolocation-cn
 host-suffix, 6.cn, geolocation-cn
 host-suffix, 6rooms.com, geolocation-cn
 host-suffix, xiu123.cn, geolocation-cn
+host-suffix, allsaints.group, geolocation-cn
+host-suffix, allsaints.site, geolocation-cn
+host-suffix, allsaints.tv, geolocation-cn
+host-suffix, allsaintsapp.cn, geolocation-cn
+host-suffix, allsaintsm.com, geolocation-cn
+host-suffix, allsaintsmusic.com, geolocation-cn
+host-suffix, asofme.cn, geolocation-cn
+host-suffix, asofme.com, geolocation-cn
+host-suffix, asofone.cn, geolocation-cn
+host-suffix, asofone.com, geolocation-cn
+host-suffix, asofone.xyz, geolocation-cn
 host-suffix, anitabi.cn, geolocation-cn
 host-suffix, b612kaji.com, geolocation-cn
 host-suffix, kajicam.com, geolocation-cn
@@ -5659,6 +5675,7 @@ host-suffix, tapnow.top, geolocation-cn
 host-suffix, qianwen.aliyun.com, geolocation-cn
 host-suffix, qianwen.com, geolocation-cn
 host-suffix, qianwenai.com, geolocation-cn
+host-suffix, qianwenaiapi.com, geolocation-cn
 host-suffix, tongyi.aliyun.com, geolocation-cn
 host-suffix, tongyi.com, geolocation-cn
 host-suffix, antafu.com, geolocation-cn
@@ -5667,7 +5684,10 @@ host-suffix, aorizon.cn, geolocation-cn
 host-suffix, happyhorse.cn, geolocation-cn
 host-suffix, happyshrimp.cn, geolocation-cn
 host-suffix, sleeplesshorizon.cn, geolocation-cn
+host-suffix, modelscope.cn, geolocation-cn
+host-suffix, chat.baidu.com, geolocation-cn
 host-suffix, wenxin.baidu.com, geolocation-cn
+host-suffix, yiyan.baidu.com, geolocation-cn
 host-suffix, dumate.cn, geolocation-cn
 host-suffix, appmiaoda.com, geolocation-cn
 host-suffix, miaoda.cn, geolocation-cn
@@ -5683,6 +5703,7 @@ host-suffix, kimi.com, geolocation-cn
 host-suffix, moonshot.cn, geolocation-cn
 host-suffix, xinghuo.xfyun.cn, geolocation-cn
 host-suffix, hailuoai.com, geolocation-cn
+host-suffix, minimax.cn, geolocation-cn
 host-suffix, minimaxi.com, geolocation-cn
 host-suffix, xingyeai.com, geolocation-cn
 host-suffix, chatterfly.cn, geolocation-cn
@@ -5736,6 +5757,7 @@ host-suffix, stepfun.com, geolocation-cn
 host-suffix, hivoice.cn, geolocation-cn
 host-suffix, unisound.com, geolocation-cn
 host-suffix, yunzhisheng.cn, geolocation-cn
+host-suffix, siliconflow.cn, geolocation-cn
 host-suffix, askdiandian.com, geolocation-cn
 host-suffix, diandianlife.top, geolocation-cn
 host-suffix, deepseek.com, geolocation-cn
@@ -5762,6 +5784,7 @@ host-suffix, building.fun, geolocation-cn
 host-suffix, instreet.com, geolocation-cn
 host-suffix, doubao-dev.com, geolocation-cn
 host-suffix, doubao.com, geolocation-cn
+host-suffix, doubao.link, geolocation-cn
 host-suffix, doubaoapps.com, geolocation-cn
 host-suffix, doubaocdn.com, geolocation-cn
 host-suffix, hi-butterfly.cn, geolocation-cn
@@ -6530,6 +6553,8 @@ host-suffix, oss-me-east-1.aliyuncs.com, geolocation-cn
 host-suffix, oss-us-east-1.aliyuncs.com, geolocation-cn
 host-suffix, oss-us-west-1.aliyuncs.com, geolocation-cn
 host-suffix, registry.aliyuncs.com, geolocation-cn
+host-suffix, cn-beijing.maas.aliyuncs.com, geolocation-cn
+host-suffix, dashscope.aliyuncs.com, geolocation-cn
 host-suffix, acjs.aliyun.com, geolocation-cn
 host-suffix, adash-emas.cn-hangzhou.aliyuncs.com, geolocation-cn
 host-suffix, adash.man.aliyuncs.com, geolocation-cn
@@ -6724,6 +6749,7 @@ host-suffix, sanxingelectric.com, geolocation-cn
 host-suffix, shinflow.com, geolocation-cn
 host-suffix, baidu, geolocation-cn
 host-suffix, 91.com, geolocation-cn
+host-suffix, aipage.cn, geolocation-cn
 host-suffix, aipage.com, geolocation-cn
 host-suffix, antpcdn.com, geolocation-cn
 host-suffix, apollo.auto, geolocation-cn
@@ -6739,6 +6765,7 @@ host-suffix, baidubcr.com, geolocation-cn
 host-suffix, baiducontent.com, geolocation-cn
 host-suffix, baidupcs.com, geolocation-cn
 host-suffix, baidustatic.com, geolocation-cn
+host-suffix, baiduyijian.com, geolocation-cn
 host-suffix, baiduyuncdn.cn, geolocation-cn
 host-suffix, baiduyuncdn.com, geolocation-cn
 host-suffix, baiduyuncdn.net, geolocation-cn
@@ -6748,6 +6775,7 @@ host-suffix, bce-cdn.cn, geolocation-cn
 host-suffix, bce-cdn.com, geolocation-cn
 host-suffix, bce-cdn.net, geolocation-cn
 host-suffix, bcebos.com, geolocation-cn
+host-suffix, bcehost.com, geolocation-cn
 host-suffix, bcelive.com, geolocation-cn
 host-suffix, bdcloudapi.com, geolocation-cn
 host-suffix, bdimg.com, geolocation-cn
@@ -6760,6 +6788,7 @@ host-suffix, bdydns.cn, geolocation-cn
 host-suffix, bdydns.com, geolocation-cn
 host-suffix, bdydns.net, geolocation-cn
 host-suffix, chuanke.com, geolocation-cn
+host-suffix, cysuo.com, geolocation-cn
 host-suffix, dlnel.com, geolocation-cn
 host-suffix, dlnel.org, geolocation-cn
 host-suffix, duapp.com, geolocation-cn
@@ -7138,7 +7167,9 @@ host-suffix, vlabstatic.com, geolocation-cn
 host-suffix, vlabvod.com, geolocation-cn
 host-suffix, capcut.cn, geolocation-cn
 host-suffix, capcut.com, geolocation-cn
+host-suffix, capcutapi.com, geolocation-cn
 host-suffix, capcutcdn-us.com, geolocation-cn
+host-suffix, capcutstatic.com, geolocation-cn
 host-suffix, toutiao.com, geolocation-cn
 host-suffix, toutiaoapi.com, geolocation-cn
 host-suffix, toutiaocdn.com, geolocation-cn
@@ -7260,6 +7291,7 @@ host-suffix, building.fun, geolocation-cn
 host-suffix, instreet.com, geolocation-cn
 host-suffix, doubao-dev.com, geolocation-cn
 host-suffix, doubao.com, geolocation-cn
+host-suffix, doubao.link, geolocation-cn
 host-suffix, doubaoapps.com, geolocation-cn
 host-suffix, doubaocdn.com, geolocation-cn
 host-suffix, hi-butterfly.cn, geolocation-cn
@@ -7528,6 +7560,10 @@ host, roovza-launches.appsflyersdk.com, geolocation-cn
 host, roovza.inapps.appsflyersdk.com, geolocation-cn
 host, roovza.launches.appsflyersdk.com, geolocation-cn
 host, roovza.skadsdk.appsflyersdk.com, geolocation-cn
+host-suffix, ads-api.tiktok.com, geolocation-cn
+host-suffix, ads-sg.tiktok.com, geolocation-cn
+host-suffix, ads.tiktok.com, geolocation-cn
+host-suffix, analytics-sg.tiktok.com, geolocation-cn
 host-suffix, analytics.tiktok.com, geolocation-cn
 host-suffix, doudou.com, geolocation-cn
 host-suffix, marscode.cn, geolocation-cn
@@ -8983,6 +9019,7 @@ host-suffix, tencentcloud-aiot.com, geolocation-cn
 host-suffix, tencentcloudapi.com, geolocation-cn
 host-suffix, tencentcloudclub.com, geolocation-cn
 host-suffix, tencentcloudcr.com, geolocation-cn
+host-suffix, tencentcloudmaas.com, geolocation-cn
 host-suffix, tencentcloudmarket.com, geolocation-cn
 host-suffix, tencentcloudns.com, geolocation-cn
 host-suffix, tencentcloudsec.com, geolocation-cn
@@ -9001,6 +9038,7 @@ host-suffix, tencenteiam.com, geolocation-cn
 host-suffix, tencentelasticsearch.com, geolocation-cn
 host-suffix, tencentid.com, geolocation-cn
 host-suffix, tencentidentity.com, geolocation-cn
+host-suffix, tencentmaas.com, geolocation-cn
 host-suffix, tencentproxy.com, geolocation-cn
 host-suffix, tencentrio.com, geolocation-cn
 host-suffix, tencenttid.com, geolocation-cn

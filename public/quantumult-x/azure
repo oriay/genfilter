@@ -38,6 +38,7 @@ host-suffix, azurecosmosdb.info, azure
 host-suffix, azurecosmosdb.net, azure
 host-suffix, azurecr-test.cn, azure
 host-suffix, azurecr.cn, azure
+host-suffix, azurecr.io, azure
 host-suffix, azuredatabricks.net, azure
 host-suffix, azuredevopslaunch.com, azure
 host-suffix, azuredigitaltwin.com, azure
@@ -80,7 +81,7 @@ host-suffix, cosmosdb.net, azure
 host-suffix, devopsms.com, azure
 host-suffix, gotcosmos.com, azure
 host-suffix, hdinsightservices.cn, azure
-host-suffix, in.applicationinsights.azure.com, azure
+host-suffix, int-azure-api.net, azure
 host-suffix, management-azure-devices-int.net, azure
 host-suffix, management-azure-devices-provisioning.cn, azure
 host-suffix, management-azure-devices.cn, azure
@@ -135,8 +136,6 @@ host-suffix, azchcdnr.com, azure
 host-suffix, azchcdns.com, azure
 host, azure.microsoft.com, azure
 host, azuremarketplace.microsoft.com, azure
-host, dc.applicationinsights.azure.com, azure
-host, live.applicationinsights.azure.com, azure
 host-suffix, azure-dns.cn, azure
 host-suffix, azure-dns.com, azure
 host-suffix, azure-dns.info, azure
@@ -152,3 +151,4 @@ host-suffix, azure-dns-7.cn, azure
 host-suffix, azure-dns-8.cn, azure
 host-suffix, azure-dns-9.cn, azure
 host-suffix, azure-dns-10.cn, azure
+host-suffix, applicationinsights.azure.com, azure

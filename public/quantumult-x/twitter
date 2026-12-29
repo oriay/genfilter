@@ -10,7 +10,6 @@ host-suffix, twitpic.com, twitter
 host-suffix, twitter.biz, twitter
 host-suffix, twitter.com, twitter
 host-suffix, twitter.jp, twitter
-host-suffix, twitter.map.fastly.net, twitter
 host-suffix, twittercommunity.com, twitter
 host-suffix, twitterflightschool.com, twitter
 host-suffix, twitterinc.com, twitter
@@ -22,4 +21,6 @@ host-suffix, twttr.net, twitter
 host-suffix, twvid.com, twitter
 host-suffix, vine.co, twitter
 host-suffix, x.com, twitter
+host-suffix, twitter.map.fastly.net, twitter
+host, ads-api.twitter.com, twitter
 host, o30969.ingest.us.sentry.io, twitter

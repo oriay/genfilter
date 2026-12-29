@@ -272,7 +272,9 @@ host-suffix, vlabstatic.com, bytedance
 host-suffix, vlabvod.com, bytedance
 host-suffix, capcut.cn, bytedance
 host-suffix, capcut.com, bytedance
+host-suffix, capcutapi.com, bytedance
 host-suffix, capcutcdn-us.com, bytedance
+host-suffix, capcutstatic.com, bytedance
 host-suffix, toutiao.com, bytedance
 host-suffix, toutiaoapi.com, bytedance
 host-suffix, toutiaocdn.com, bytedance
@@ -394,6 +396,7 @@ host-suffix, building.fun, bytedance
 host-suffix, instreet.com, bytedance
 host-suffix, doubao-dev.com, bytedance
 host-suffix, doubao.com, bytedance
+host-suffix, doubao.link, bytedance
 host-suffix, doubaoapps.com, bytedance
 host-suffix, doubaocdn.com, bytedance
 host-suffix, hi-butterfly.cn, bytedance
@@ -662,6 +665,10 @@ host, roovza-launches.appsflyersdk.com, bytedance
 host, roovza.inapps.appsflyersdk.com, bytedance
 host, roovza.launches.appsflyersdk.com, bytedance
 host, roovza.skadsdk.appsflyersdk.com, bytedance
+host-suffix, ads-api.tiktok.com, bytedance
+host-suffix, ads-sg.tiktok.com, bytedance
+host-suffix, ads.tiktok.com, bytedance
+host-suffix, analytics-sg.tiktok.com, bytedance
 host-suffix, analytics.tiktok.com, bytedance
 host-suffix, doudou.com, bytedance
 host-suffix, marscode.cn, bytedance
