@@ -803,6 +803,7 @@ host-suffix, uczzd.cn, category-ads-all
 host-suffix, ads.uc.cn, category-ads-all
 host-suffix, adslot.uc.cn, category-ads-all
 host-suffix, cnzz.com, category-ads-all
+host-suffix, effirst.com, category-ads-all
 host-suffix, mobmore.com, category-ads-all
 host-suffix, puata.info, category-ads-all
 host-suffix, shujupie.com, category-ads-all
@@ -4792,6 +4793,7 @@ host-suffix, googleearth.com, category-ads-all
 host-suffix, googlefiber.com, category-ads-all
 host-suffix, googlefiber.net, category-ads-all
 host-suffix, googlefinland.com, category-ads-all
+host-suffix, googlegroups.com, category-ads-all
 host-suffix, googlemail.com, category-ads-all
 host-suffix, googlemaps.com, category-ads-all
 host-suffix, googlepagecreator.com, category-ads-all
@@ -4955,6 +4957,7 @@ host-suffix, 2mdn-cn.net, category-ads-all
 host-suffix, 2mdn.net, category-ads-all
 host-suffix, admob-cn.com, category-ads-all
 host-suffix, admob.com, category-ads-all
+host-suffix, adsbygoogle.com, category-ads-all
 host-suffix, adsense.com, category-ads-all
 host-suffix, adsensecustomsearchads.com, category-ads-all
 host-suffix, adsenseformobileapps.com, category-ads-all

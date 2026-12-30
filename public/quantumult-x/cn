@@ -1990,6 +1990,7 @@ host, p9-juejin.byteimg.com, cn
 host-suffix, dengguobi.com, cn
 host-suffix, houyicaiji.com, cn
 host-suffix, jinglingbiaozhu.com, cn
+host-suffix, oschina.cn, cn
 host-suffix, oschina.net, cn
 host-suffix, gitee.com, cn
 host-suffix, gitee.io, cn
@@ -5605,6 +5606,7 @@ host-suffix, blyun.com, cn
 host-suffix, medalink.cn, cn
 host-suffix, cae.cn, cn
 host-suffix, cas.cn, cn
+host-suffix, cass.cn, cn
 host-suffix, chinabooktrading.com, cn
 host-suffix, chinaxiv.org, cn
 host-suffix, cidp.com.cn, cn
@@ -6691,6 +6693,7 @@ host-suffix, uczzd.cn, cn
 host-suffix, ads.uc.cn, cn
 host-suffix, adslot.uc.cn, cn
 host-suffix, cnzz.com, cn
+host-suffix, effirst.com, cn
 host-suffix, mobmore.com, cn
 host-suffix, puata.info, cn
 host-suffix, shujupie.com, cn

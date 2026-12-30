@@ -628,6 +628,7 @@ host-suffix, googleearth.com, category-companies
 host-suffix, googlefiber.com, category-companies
 host-suffix, googlefiber.net, category-companies
 host-suffix, googlefinland.com, category-companies
+host-suffix, googlegroups.com, category-companies
 host-suffix, googlemail.com, category-companies
 host-suffix, googlemaps.com, category-companies
 host-suffix, googlepagecreator.com, category-companies
@@ -791,6 +792,7 @@ host-suffix, 2mdn-cn.net, category-companies
 host-suffix, 2mdn.net, category-companies
 host-suffix, admob-cn.com, category-companies
 host-suffix, admob.com, category-companies
+host-suffix, adsbygoogle.com, category-companies
 host-suffix, adsense.com, category-companies
 host-suffix, adsensecustomsearchads.com, category-companies
 host-suffix, adsenseformobileapps.com, category-companies

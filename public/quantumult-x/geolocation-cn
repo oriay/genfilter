@@ -1942,6 +1942,7 @@ host, p9-juejin.byteimg.com, geolocation-cn
 host-suffix, dengguobi.com, geolocation-cn
 host-suffix, houyicaiji.com, geolocation-cn
 host-suffix, jinglingbiaozhu.com, geolocation-cn
+host-suffix, oschina.cn, geolocation-cn
 host-suffix, oschina.net, geolocation-cn
 host-suffix, gitee.com, geolocation-cn
 host-suffix, gitee.io, geolocation-cn
@@ -5557,6 +5558,7 @@ host-suffix, blyun.com, geolocation-cn
 host-suffix, medalink.cn, geolocation-cn
 host-suffix, cae.cn, geolocation-cn
 host-suffix, cas.cn, geolocation-cn
+host-suffix, cass.cn, geolocation-cn
 host-suffix, chinabooktrading.com, geolocation-cn
 host-suffix, chinaxiv.org, geolocation-cn
 host-suffix, cidp.com.cn, geolocation-cn
@@ -6643,6 +6645,7 @@ host-suffix, uczzd.cn, geolocation-cn
 host-suffix, ads.uc.cn, geolocation-cn
 host-suffix, adslot.uc.cn, geolocation-cn
 host-suffix, cnzz.com, geolocation-cn
+host-suffix, effirst.com, geolocation-cn
 host-suffix, mobmore.com, geolocation-cn
 host-suffix, puata.info, geolocation-cn
 host-suffix, shujupie.com, geolocation-cn

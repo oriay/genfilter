@@ -334,6 +334,7 @@ host-suffix, googleearth.com, alphabet
 host-suffix, googlefiber.com, alphabet
 host-suffix, googlefiber.net, alphabet
 host-suffix, googlefinland.com, alphabet
+host-suffix, googlegroups.com, alphabet
 host-suffix, googlemail.com, alphabet
 host-suffix, googlemaps.com, alphabet
 host-suffix, googlepagecreator.com, alphabet
@@ -497,6 +498,7 @@ host-suffix, 2mdn-cn.net, alphabet
 host-suffix, 2mdn.net, alphabet
 host-suffix, admob-cn.com, alphabet
 host-suffix, admob.com, alphabet
+host-suffix, adsbygoogle.com, alphabet
 host-suffix, adsense.com, alphabet
 host-suffix, adsensecustomsearchads.com, alphabet
 host-suffix, adsenseformobileapps.com, alphabet

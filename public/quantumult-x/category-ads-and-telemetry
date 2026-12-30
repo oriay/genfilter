@@ -782,6 +782,7 @@ host-suffix, uczzd.cn, category-ads-and-telemetry
 host-suffix, ads.uc.cn, category-ads-and-telemetry
 host-suffix, adslot.uc.cn, category-ads-and-telemetry
 host-suffix, cnzz.com, category-ads-and-telemetry
+host-suffix, effirst.com, category-ads-and-telemetry
 host-suffix, mobmore.com, category-ads-and-telemetry
 host-suffix, puata.info, category-ads-and-telemetry
 host-suffix, shujupie.com, category-ads-and-telemetry
@@ -4771,6 +4772,7 @@ host-suffix, googleearth.com, category-ads-and-telemetry
 host-suffix, googlefiber.com, category-ads-and-telemetry
 host-suffix, googlefiber.net, category-ads-and-telemetry
 host-suffix, googlefinland.com, category-ads-and-telemetry
+host-suffix, googlegroups.com, category-ads-and-telemetry
 host-suffix, googlemail.com, category-ads-and-telemetry
 host-suffix, googlemaps.com, category-ads-and-telemetry
 host-suffix, googlepagecreator.com, category-ads-and-telemetry
@@ -4934,6 +4936,7 @@ host-suffix, 2mdn-cn.net, category-ads-and-telemetry
 host-suffix, 2mdn.net, category-ads-and-telemetry
 host-suffix, admob-cn.com, category-ads-and-telemetry
 host-suffix, admob.com, category-ads-and-telemetry
+host-suffix, adsbygoogle.com, category-ads-and-telemetry
 host-suffix, adsense.com, category-ads-and-telemetry
 host-suffix, adsensecustomsearchads.com, category-ads-and-telemetry
 host-suffix, adsenseformobileapps.com, category-ads-and-telemetry
@@ -10821,6 +10824,7 @@ host-suffix, uczzd.cn, category-ads-and-telemetry
 host-suffix, ads.uc.cn, category-ads-and-telemetry
 host-suffix, adslot.uc.cn, category-ads-and-telemetry
 host-suffix, cnzz.com, category-ads-and-telemetry
+host-suffix, effirst.com, category-ads-and-telemetry
 host-suffix, mobmore.com, category-ads-and-telemetry
 host-suffix, puata.info, category-ads-and-telemetry
 host-suffix, shujupie.com, category-ads-and-telemetry
