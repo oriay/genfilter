@@ -108,6 +108,7 @@ host-suffix, talkai.info, geolocation-!cn
 host-suffix, tapnow.ai, geolocation-!cn
 host-suffix, tripo3d.ai, geolocation-!cn
 host-suffix, undetectable.ai, geolocation-!cn
+host-suffix, workbuddy.ai, geolocation-!cn
 host-suffix, ant.dev, geolocation-!cn
 host-suffix, anthropic.com, geolocation-!cn
 host-suffix, anthropic.team, geolocation-!cn
@@ -1828,6 +1829,7 @@ host-suffix, unicreditbank.ru, geolocation-!cn
 host-suffix, pochtabank.ru, geolocation-!cn
 host-suffix, rncb.ru, geolocation-!cn
 host-suffix, sbpvtb.ru, geolocation-!cn
+host-suffix, vneshtbank.ru, geolocation-!cn
 host-suffix, vtb-direct.com, geolocation-!cn
 host-suffix, vtb-grants.fut.ru, geolocation-!cn
 host-suffix, vtb.com, geolocation-!cn
@@ -7263,6 +7265,7 @@ host-suffix, hbo.com.edgesuite.net, geolocation-!cn
 host-suffix, hbo.map.fastly.net, geolocation-!cn
 host-suffix, hbomax-images.warnermediacdn.com, geolocation-!cn
 host-suffix, hbomaxdash.s.llnwi.net, geolocation-!cn
+host, d1mgq2hv32qvw2.cloudfront.net, geolocation-!cn
 host-suffix, imdb, geolocation-!cn
 host-suffix, boxofficemojo.com, geolocation-!cn
 host-suffix, imdb.com, geolocation-!cn

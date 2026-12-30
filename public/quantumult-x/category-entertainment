@@ -1532,6 +1532,7 @@ host-suffix, hbo.com.edgesuite.net, category-entertainment
 host-suffix, hbo.map.fastly.net, category-entertainment
 host-suffix, hbomax-images.warnermediacdn.com, category-entertainment
 host-suffix, hbomaxdash.s.llnwi.net, category-entertainment
+host, d1mgq2hv32qvw2.cloudfront.net, category-entertainment
 host-suffix, imdb, category-entertainment
 host-suffix, boxofficemojo.com, category-entertainment
 host-suffix, imdb.com, category-entertainment
