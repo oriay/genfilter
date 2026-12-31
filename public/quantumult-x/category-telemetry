@@ -4560,6 +4560,7 @@ host-suffix, sina, category-telemetry
 host-suffix, weibo, category-telemetry
 host-suffix, xn--9krt00a, category-telemetry
 host-suffix, 97973.com, category-telemetry
+host-suffix, hstong.com, category-telemetry
 host-suffix, krcom.cn, category-telemetry
 host-suffix, picself.cn, category-telemetry
 host-suffix, sina.cn, category-telemetry
@@ -4654,6 +4655,7 @@ host-suffix, iot-tencent.com, category-telemetry
 host-suffix, myapp.com, category-telemetry
 host-suffix, qlivecdn.com, category-telemetry
 host-suffix, qlogo.cn, category-telemetry
+host-suffix, qmail.com, category-telemetry
 host-suffix, qpic.cn, category-telemetry
 host-suffix, qq.cn.com, category-telemetry
 host-suffix, qq.com, category-telemetry
@@ -4662,6 +4664,7 @@ host-suffix, qq.wang, category-telemetry
 host-suffix, qqmail.com, category-telemetry
 host-suffix, qzone.com, category-telemetry
 host-suffix, rtx.com.cn, category-telemetry
+host-suffix, rtxapp.com, category-telemetry
 host-suffix, servicewechat.com, category-telemetry
 host-suffix, tencent.cn, category-telemetry
 host-suffix, tencent.co.id, category-telemetry
@@ -4671,7 +4674,10 @@ host-suffix, tencent.com.hk, category-telemetry
 host-suffix, tencent.net, category-telemetry
 host-suffix, tencent.net.cn, category-telemetry
 host-suffix, tencentads.com, category-telemetry
+host-suffix, tencentmeeting.cn, category-telemetry
+host-suffix, tencentmeeting.com, category-telemetry
 host-suffix, tencentmiying.com, category-telemetry
+host-suffix, tencentsuite.com, category-telemetry
 host-suffix, tengmed.com, category-telemetry
 host-suffix, tenpay.com, category-telemetry
 host-suffix, tenpayglobal.com, category-telemetry
@@ -4685,6 +4691,7 @@ host-suffix, weiyun.com, category-telemetry
 host-suffix, wxcloudrun.com, category-telemetry
 host-suffix, wxgateway.com, category-telemetry
 host-suffix, wxlivecdn.com, category-telemetry
+host-suffix, wxworklive.com, category-telemetry
 host-suffix, mmbizurl.cn, category-telemetry
 host-suffix, url.cn, category-telemetry
 host-suffix, wxaurl.cn, category-telemetry
@@ -5555,6 +5562,7 @@ host-suffix, miwifi.com, category-telemetry
 host-suffix, xiaomi.cn, category-telemetry
 host-suffix, xiaomi.com, category-telemetry
 host-suffix, xiaomi.net, category-telemetry
+host-suffix, xiaomiauto.com, category-telemetry
 host-suffix, xiaomicp.com, category-telemetry
 host-suffix, xiaomidns.cn, category-telemetry
 host-suffix, xiaomidns.com, category-telemetry
@@ -5578,6 +5586,8 @@ host-suffix, migames.com, category-telemetry
 host-suffix, wali.com, category-telemetry
 host-suffix, airstarfinance.net, category-telemetry
 host-suffix, mipay.com, category-telemetry
+host-suffix, mipay.net, category-telemetry
+host-suffix, mixiaojin.com, category-telemetry
 host-suffix, duokan.com, category-telemetry
 host-suffix, duokanbox.com, category-telemetry
 host-suffix, xiaomiyoupin.com, category-telemetry

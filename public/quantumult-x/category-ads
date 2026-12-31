@@ -8550,6 +8550,7 @@ host-suffix, sina, category-ads
 host-suffix, weibo, category-ads
 host-suffix, xn--9krt00a, category-ads
 host-suffix, 97973.com, category-ads
+host-suffix, hstong.com, category-ads
 host-suffix, krcom.cn, category-ads
 host-suffix, picself.cn, category-ads
 host-suffix, sina.cn, category-ads
@@ -8715,6 +8716,7 @@ host-suffix, iot-tencent.com, category-ads
 host-suffix, myapp.com, category-ads
 host-suffix, qlivecdn.com, category-ads
 host-suffix, qlogo.cn, category-ads
+host-suffix, qmail.com, category-ads
 host-suffix, qpic.cn, category-ads
 host-suffix, qq.cn.com, category-ads
 host-suffix, qq.com, category-ads
@@ -8723,6 +8725,7 @@ host-suffix, qq.wang, category-ads
 host-suffix, qqmail.com, category-ads
 host-suffix, qzone.com, category-ads
 host-suffix, rtx.com.cn, category-ads
+host-suffix, rtxapp.com, category-ads
 host-suffix, servicewechat.com, category-ads
 host-suffix, tencent.cn, category-ads
 host-suffix, tencent.co.id, category-ads
@@ -8732,7 +8735,10 @@ host-suffix, tencent.com.hk, category-ads
 host-suffix, tencent.net, category-ads
 host-suffix, tencent.net.cn, category-ads
 host-suffix, tencentads.com, category-ads
+host-suffix, tencentmeeting.cn, category-ads
+host-suffix, tencentmeeting.com, category-ads
 host-suffix, tencentmiying.com, category-ads
+host-suffix, tencentsuite.com, category-ads
 host-suffix, tengmed.com, category-ads
 host-suffix, tenpay.com, category-ads
 host-suffix, tenpayglobal.com, category-ads
@@ -8746,6 +8752,7 @@ host-suffix, weiyun.com, category-ads
 host-suffix, wxcloudrun.com, category-ads
 host-suffix, wxgateway.com, category-ads
 host-suffix, wxlivecdn.com, category-ads
+host-suffix, wxworklive.com, category-ads
 host-suffix, mmbizurl.cn, category-ads
 host-suffix, url.cn, category-ads
 host-suffix, wxaurl.cn, category-ads
@@ -9644,6 +9651,7 @@ host-suffix, miwifi.com, category-ads
 host-suffix, xiaomi.cn, category-ads
 host-suffix, xiaomi.com, category-ads
 host-suffix, xiaomi.net, category-ads
+host-suffix, xiaomiauto.com, category-ads
 host-suffix, xiaomicp.com, category-ads
 host-suffix, xiaomidns.cn, category-ads
 host-suffix, xiaomidns.com, category-ads
@@ -9667,6 +9675,8 @@ host-suffix, migames.com, category-ads
 host-suffix, wali.com, category-ads
 host-suffix, airstarfinance.net, category-ads
 host-suffix, mipay.com, category-ads
+host-suffix, mipay.net, category-ads
+host-suffix, mixiaojin.com, category-ads
 host-suffix, duokan.com, category-ads
 host-suffix, duokanbox.com, category-ads
 host-suffix, xiaomiyoupin.com, category-ads

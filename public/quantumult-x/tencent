@@ -13,6 +13,7 @@ host-suffix, iot-tencent.com, tencent
 host-suffix, myapp.com, tencent
 host-suffix, qlivecdn.com, tencent
 host-suffix, qlogo.cn, tencent
+host-suffix, qmail.com, tencent
 host-suffix, qpic.cn, tencent
 host-suffix, qq.cn.com, tencent
 host-suffix, qq.com, tencent
@@ -21,6 +22,7 @@ host-suffix, qq.wang, tencent
 host-suffix, qqmail.com, tencent
 host-suffix, qzone.com, tencent
 host-suffix, rtx.com.cn, tencent
+host-suffix, rtxapp.com, tencent
 host-suffix, servicewechat.com, tencent
 host-suffix, tencent.cn, tencent
 host-suffix, tencent.co.id, tencent
@@ -30,7 +32,10 @@ host-suffix, tencent.com.hk, tencent
 host-suffix, tencent.net, tencent
 host-suffix, tencent.net.cn, tencent
 host-suffix, tencentads.com, tencent
+host-suffix, tencentmeeting.cn, tencent
+host-suffix, tencentmeeting.com, tencent
 host-suffix, tencentmiying.com, tencent
+host-suffix, tencentsuite.com, tencent
 host-suffix, tengmed.com, tencent
 host-suffix, tenpay.com, tencent
 host-suffix, tenpayglobal.com, tencent
@@ -44,6 +49,7 @@ host-suffix, weiyun.com, tencent
 host-suffix, wxcloudrun.com, tencent
 host-suffix, wxgateway.com, tencent
 host-suffix, wxlivecdn.com, tencent
+host-suffix, wxworklive.com, tencent
 host-suffix, mmbizurl.cn, tencent
 host-suffix, url.cn, tencent
 host-suffix, wxaurl.cn, tencent

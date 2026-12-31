@@ -1,5 +1,6 @@
 host-suffix, 95508.com, category-bank-cn
 host-suffix, abchina.com, category-bank-cn
+host-suffix, abchina.com.cn, category-bank-cn
 host-suffix, bankcomm.cn, category-bank-cn
 host-suffix, bankcomm.com, category-bank-cn
 host-suffix, bankofbeijing.com.cn, category-bank-cn
@@ -13,11 +14,16 @@ host-suffix, cgbchina.com.cn, category-bank-cn
 host-suffix, cib.com.cn, category-bank-cn
 host-suffix, citibank.com.cn, category-bank-cn
 host-suffix, cmbc.com.cn, category-bank-cn
+host-suffix, crbank.com.cn, category-bank-cn
+host-suffix, hsbank.com.cn, category-bank-cn
 host-suffix, hxb.com.cn, category-bank-cn
 host-suffix, ibangbank.com, category-bank-cn
+host-suffix, jsbchina.cn, category-bank-cn
+host-suffix, nbcb.com.cn, category-bank-cn
 host-suffix, njcb.com.cn, category-bank-cn
 host-suffix, psbc.com, category-bank-cn
 host-suffix, spdb.com.cn, category-bank-cn
+host-suffix, suzhoubank.com, category-bank-cn
 host-suffix, whccb.com, category-bank-cn
 host-suffix, kcbebank.com, category-bank-cn
 host-suffix, shrbank.com, category-bank-cn
@@ -79,9 +85,11 @@ host-suffix, ccbtrust.com.cn, category-bank-cn
 host-suffix, ccbxt.com, category-bank-cn
 host-suffix, citic, category-bank-cn
 host-suffix, xn--fiq64b, category-bank-cn
+host-suffix, aibank.com, category-bank-cn
 host-suffix, cfc108.com, category-bank-cn
 host-suffix, chinaamc.com, category-bank-cn
 host-suffix, citic-prudential.com.cn, category-bank-cn
+host-suffix, citicaibank.cn, category-bank-cn
 host-suffix, citicbank.com, category-bank-cn
 host-suffix, citiccapital.com, category-bank-cn
 host-suffix, citiciam.com, category-bank-cn

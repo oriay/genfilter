@@ -1703,9 +1703,11 @@ host-suffix, woread.com.cn, category-cn-expat
 host-suffix, wosms.cn, category-cn-expat
 host-suffix, citic, category-cn-expat
 host-suffix, xn--fiq64b, category-cn-expat
+host-suffix, aibank.com, category-cn-expat
 host-suffix, cfc108.com, category-cn-expat
 host-suffix, chinaamc.com, category-cn-expat
 host-suffix, citic-prudential.com.cn, category-cn-expat
+host-suffix, citicaibank.cn, category-cn-expat
 host-suffix, citicbank.com, category-cn-expat
 host-suffix, citiccapital.com, category-cn-expat
 host-suffix, citiciam.com, category-cn-expat
@@ -1763,6 +1765,7 @@ host-suffix, hhtravel.com, category-cn-expat
 host-suffix, hhtravel.com.tw, category-cn-expat
 host-suffix, izuchebao.com, category-cn-expat
 host-suffix, lvtds.com, category-cn-expat
+host-suffix, occpay.com, category-cn-expat
 host-suffix, shuntu.cn, category-cn-expat
 host-suffix, skysea.com, category-cn-expat
 host-suffix, suanya.cn, category-cn-expat
@@ -1853,6 +1856,7 @@ host-suffix, didiaustralia.blog, category-cn-expat
 host-suffix, didichuxing.com, category-cn-expat
 host-suffix, didiglobal.com, category-cn-expat
 host-suffix, didimobility.co.jp, category-cn-expat
+host-suffix, didipayment.com.cn, category-cn-expat
 host-suffix, didistatic.com, category-cn-expat
 host-suffix, diditaxi.com.cn, category-cn-expat
 host-suffix, hongyibo.com.cn, category-cn-expat
@@ -2709,6 +2713,7 @@ host-suffix, sina, category-cn-expat
 host-suffix, weibo, category-cn-expat
 host-suffix, xn--9krt00a, category-cn-expat
 host-suffix, 97973.com, category-cn-expat
+host-suffix, hstong.com, category-cn-expat
 host-suffix, krcom.cn, category-cn-expat
 host-suffix, picself.cn, category-cn-expat
 host-suffix, sina.cn, category-cn-expat
@@ -2778,6 +2783,7 @@ host-suffix, iot-tencent.com, category-cn-expat
 host-suffix, myapp.com, category-cn-expat
 host-suffix, qlivecdn.com, category-cn-expat
 host-suffix, qlogo.cn, category-cn-expat
+host-suffix, qmail.com, category-cn-expat
 host-suffix, qpic.cn, category-cn-expat
 host-suffix, qq.cn.com, category-cn-expat
 host-suffix, qq.com, category-cn-expat
@@ -2786,6 +2792,7 @@ host-suffix, qq.wang, category-cn-expat
 host-suffix, qqmail.com, category-cn-expat
 host-suffix, qzone.com, category-cn-expat
 host-suffix, rtx.com.cn, category-cn-expat
+host-suffix, rtxapp.com, category-cn-expat
 host-suffix, servicewechat.com, category-cn-expat
 host-suffix, tencent.cn, category-cn-expat
 host-suffix, tencent.co.id, category-cn-expat
@@ -2795,7 +2802,10 @@ host-suffix, tencent.com.hk, category-cn-expat
 host-suffix, tencent.net, category-cn-expat
 host-suffix, tencent.net.cn, category-cn-expat
 host-suffix, tencentads.com, category-cn-expat
+host-suffix, tencentmeeting.cn, category-cn-expat
+host-suffix, tencentmeeting.com, category-cn-expat
 host-suffix, tencentmiying.com, category-cn-expat
+host-suffix, tencentsuite.com, category-cn-expat
 host-suffix, tengmed.com, category-cn-expat
 host-suffix, tenpay.com, category-cn-expat
 host-suffix, tenpayglobal.com, category-cn-expat
@@ -2809,6 +2819,7 @@ host-suffix, weiyun.com, category-cn-expat
 host-suffix, wxcloudrun.com, category-cn-expat
 host-suffix, wxgateway.com, category-cn-expat
 host-suffix, wxlivecdn.com, category-cn-expat
+host-suffix, wxworklive.com, category-cn-expat
 host-suffix, mmbizurl.cn, category-cn-expat
 host-suffix, url.cn, category-cn-expat
 host-suffix, wxaurl.cn, category-cn-expat
@@ -3520,6 +3531,7 @@ host-suffix, miwifi.com, category-cn-expat
 host-suffix, xiaomi.cn, category-cn-expat
 host-suffix, xiaomi.com, category-cn-expat
 host-suffix, xiaomi.net, category-cn-expat
+host-suffix, xiaomiauto.com, category-cn-expat
 host-suffix, xiaomicp.com, category-cn-expat
 host-suffix, xiaomidns.cn, category-cn-expat
 host-suffix, xiaomidns.com, category-cn-expat
@@ -3543,6 +3555,8 @@ host-suffix, migames.com, category-cn-expat
 host-suffix, wali.com, category-cn-expat
 host-suffix, airstarfinance.net, category-cn-expat
 host-suffix, mipay.com, category-cn-expat
+host-suffix, mipay.net, category-cn-expat
+host-suffix, mixiaojin.com, category-cn-expat
 host-suffix, duokan.com, category-cn-expat
 host-suffix, duokanbox.com, category-cn-expat
 host-suffix, xiaomiyoupin.com, category-cn-expat
