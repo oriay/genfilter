@@ -1752,6 +1752,7 @@ host-suffix, uab.com.mm, geolocation-!cn
 host-suffix, waveomoney.com.mm, geolocation-!cn
 host-suffix, yomabank.com, geolocation-!cn
 host-suffix, ysx-mm.com, geolocation-!cn
+host-suffix, alfa.fp.f6.security, geolocation-!cn
 host-suffix, alfa.me, geolocation-!cn
 host-suffix, alfabank.ru, geolocation-!cn
 host-suffix, alfabank.sale, geolocation-!cn
@@ -1834,6 +1835,7 @@ host-suffix, vneshtbank.ru, geolocation-!cn
 host-suffix, vtb-direct.com, geolocation-!cn
 host-suffix, vtb-grants.fut.ru, geolocation-!cn
 host-suffix, vtb.com, geolocation-!cn
+host-suffix, vtb.fp.f6.security, geolocation-!cn
 host-suffix, vtb.ru, geolocation-!cn
 host-suffix, vtbbo.ru, geolocation-!cn
 host-suffix, vtbglobalperspectives.com, geolocation-!cn

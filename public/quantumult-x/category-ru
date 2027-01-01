@@ -64,6 +64,8 @@ host-suffix, 3ebra.net, category-ru
 host-suffix, apptrackpets.com, category-ru
 host-suffix, bonuscake.ru, category-ru
 host-suffix, eventtrace.ru, category-ru
+host-suffix, f6.ru, category-ru
+host-suffix, f6.security, category-ru
 host-suffix, foto-planeta.com, category-ru
 host-suffix, litres.ru, category-ru
 host-suffix, megabitus.com, category-ru
@@ -2115,6 +2117,7 @@ host-suffix, kinopoisk-ru.clstorage.net, category-ru
 host-suffix, kp.yandex.net, category-ru
 host, kp-config-smart-tv.akamaized.net, category-ru
 host, kp-configs-smart-tv.s3.eu-central-1.amazonaws.com, category-ru
+host-suffix, alfa.fp.f6.security, category-ru
 host-suffix, alfa.me, category-ru
 host-suffix, alfabank.ru, category-ru
 host-suffix, alfabank.sale, category-ru
@@ -2197,6 +2200,7 @@ host-suffix, vneshtbank.ru, category-ru
 host-suffix, vtb-direct.com, category-ru
 host-suffix, vtb-grants.fut.ru, category-ru
 host-suffix, vtb.com, category-ru
+host-suffix, vtb.fp.f6.security, category-ru
 host-suffix, vtb.ru, category-ru
 host-suffix, vtbbo.ru, category-ru
 host-suffix, vtbglobalperspectives.com, category-ru
